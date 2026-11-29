@@ -1,11 +1,45 @@
 {
   "site": "Straddie Headline Open Mic",
-  "date": "2026-11-28",
-  "generated_at": "2026-11-28T13:25:58.476798+10:00",
-  "generated_label": "28 Nov 2026, 01:25 PM AEST",
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T12:27:53.320395+10:00",
+  "generated_label": "29 Nov 2026, 12:27 PM AEST",
   "source_count": 14,
-  "headline_count": 15,
+  "headline_count": 18,
   "headlines": [
+    {
+      "id": "gary-boyce-after-swan-dance-nailed-a-hat-trick-today-at--a0cbd5ccff",
+      "title": "Gary Boyce after Swan Dance nailed a hat-trick today at Morphettville",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNODNiNUlMRVg5MklST3piQ01NX05wMWNTNmRtenYxckU2cWNHejRaNC1OMVYtd2VHWWh6NW41dUhoS0ljNEEtb1JoRG5WSV9HM20zYTNSQk9UV3ZtaS0zdC03bDdEa0hjem44TllMNzJ2ZGE5cWZYV1FNNDZKSXI2WjhFMmxqUUFjVGQyUkpiTlh6ZWdWMFJ5Z2JySWg1WHNLSzhkbmJtQk5weHRSVmw4OWNhdlZfaW1hanJIUUMwXzJiS1RwMEdHRnp1REZqYmF5RWxBdjBR?oc=5",
+      "source": "NT News",
+      "country": "Australia",
+      "source_type": "Darwin newspaper / prime front-page target",
+      "priority": "prime",
+      "published": "2026-11-28T13:55:32+10:00",
+      "score": 34,
+      "why": "A household object has somehow reached the news desk.",
+      "signals": [
+        "A household object has somehow reached the news desk.",
+        "Prime NT News target: Darwin front-page energy gets first look."
+      ],
+      "image": "assets/data/headline-images/gary-boyce-after-swan-dance-nailed-a-hat-trick-today-at--a0cbd5ccff.svg"
+    },
+    {
+      "id": "gone-with-the-wind-cyclone-risk-home-sites-cleared-for-a-c68979079e",
+      "title": "Gone with the wind: Cyclone-risk home sites cleared for auction",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOeS00Y1E2X2lQbkxDY2ZEQnkzamtBSEJBcTl6c1hrSzNYTFVJSTZqYURXdVczSVg0aFJYVEdWTDk2ZDN2c0Z6OE9vc2ZYS0tWZzRidlJlRkJGRGtTc296SkR3Z3ZGMWhubnRVN2FvQVdmMWJnTm1oS0tzYl9xal9nVnhNdExFRkFNTHVsaFY4bjV6T1Jxd3VuaDVJV3BCTE5abzNYZUZmWHFCMUxGVC11X1lydVphbVh4THNQNGhhXzZiMkt6cnVhWjhSOU44aWJHbjA3VExCNzdRZG50SWxGc3l6OE8yaWZPdXhlSUZsZ1JHRS1HaFJZMGstdHY2WDd6MVBBcmhiMnFHT0RwYXdv?oc=5",
+      "source": "NT News",
+      "country": "Australia",
+      "source_type": "Darwin newspaper / prime front-page target",
+      "priority": "prime",
+      "published": "2026-11-27T04:18:05+10:00",
+      "score": 31,
+      "why": "It has the shape of a tiny adventure reported with a straight face.",
+      "signals": [
+        "It has the shape of a tiny adventure reported with a straight face.",
+        "Prime NT News target: Darwin front-page energy gets first look."
+      ],
+      "image": "assets/data/headline-images/gone-with-the-wind-cyclone-risk-home-sites-cleared-for-a-c68979079e.svg"
+    },
     {
       "id": "strange-doorway-and-tool-spotted-on-mars-could-be-proof--fd24fff618",
       "title": "Strange ‘doorway’ and ‘tool’ spotted on Mars could be ‘proof’ of alien life",
@@ -198,21 +232,21 @@
       "image": "assets/data/headline-images/meet-the-frankenhamster-scientists-create-bizarre-planim-84622f7b1e.svg"
     },
     {
-      "id": "nine-us-states-struggle-to-restore-power-after-thanksgiv-6e0a63b445",
-      "title": "Nine US states struggle to restore power after Thanksgiving storm as weekend travel chaos looms for millions",
-      "url": "https://www.dailymail.com/sciencetech/article-16326797/thanksgiving-storm-power-outage-east-coast.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "id": "scientists-detect-dozens-of-mysterious-signals-in-search-f18ce8168b",
+      "title": "Scientists detect dozens of mysterious signals in search of aliens that could already be watching Earth",
+      "url": "https://www.dailymail.com/sciencetech/article-16318031/scientists-detect-radio-signals-seti-california.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
       "source": "Daily Mail Science",
       "country": "United Kingdom",
       "source_type": "newspaper science / odd discoveries",
       "priority": "tabloid",
-      "published": "2026-11-28T02:54:11+10:00",
-      "score": 13,
-      "why": "The word chaos gives it open-mic energy.",
+      "published": "2026-11-29T11:57:14+10:00",
+      "score": 15,
+      "why": "A wonderfully specific detail has taken centre stage.",
       "signals": [
-        "The word chaos gives it open-mic energy.",
+        "A wonderfully specific detail has taken centre stage.",
         "Tabloid target: ranked up when the wording already has a wobble."
       ],
-      "image": "assets/data/headline-images/nine-us-states-struggle-to-restore-power-after-thanksgiv-6e0a63b445.svg"
+      "image": "assets/data/headline-images/scientists-detect-dozens-of-mysterious-signals-in-search-f18ce8168b.svg"
     },
     {
       "id": "former-pentagon-contractor-claims-aliens-are-living-amon-00c109fcc4",
@@ -232,20 +266,20 @@
       "image": "assets/data/headline-images/former-pentagon-contractor-claims-aliens-are-living-amon-00c109fcc4.svg"
     },
     {
-      "id": "purse-found-of-woman-24-swept-from-california-beach-thre-a4ee8a04cc",
-      "title": "Purse found of woman, 24, swept from California beach three weeks ago",
-      "url": "https://www.theguardian.com/us-news/2026/nov/27/purse-found-woman-california-beach-wave",
-      "source": "The Guardian World",
-      "country": "United Kingdom",
+      "id": "the-country-schoolmaster-a-mystery-in-88-letters-by-kate-cbdcaa33f1",
+      "title": "The Country Schoolmaster: A Mystery in 88 Letters by Kate Grenville – Literary pleasures",
+      "url": "https://www.irishtimes.com/culture/books/review/2026/11/28/the-country-schoolmaster-a-mystery-in-88-letters-kate-grenville-literary-pleasures/",
+      "source": "The Irish Times",
+      "country": "Ireland",
       "source_type": "newspaper",
       "priority": "standard",
-      "published": "2026-11-28T09:43:00+10:00",
+      "published": "2026-11-28T14:48:00+10:00",
       "score": 9,
-      "why": "The object list sounds like someone shuffled three different stories together.",
+      "why": "A mystery is doing a lot of work in a very small sentence.",
       "signals": [
-        "The object list sounds like someone shuffled three different stories together."
+        "A mystery is doing a lot of work in a very small sentence."
       ],
-      "image": "assets/data/headline-images/purse-found-of-woman-24-swept-from-california-beach-thre-a4ee8a04cc.svg"
+      "image": "assets/data/headline-images/the-country-schoolmaster-a-mystery-in-88-letters-by-kate-cbdcaa33f1.svg"
     },
     {
       "id": "the-giant-turtles-travelling-12-000km-to-new-zealand-nee-e0ee45d607",
@@ -262,6 +296,24 @@
         "The scale is doing deadpan comedy."
       ],
       "image": "assets/data/headline-images/the-giant-turtles-travelling-12-000km-to-new-zealand-nee-e0ee45d607.svg"
+    },
+    {
+      "id": "how-can-that-many-people-just-vanish-the-endless-search--49a161921b",
+      "title": "‘How can that many people just vanish?’ The endless search for Australia’s 2,800 long-term missing",
+      "url": "https://www.theguardian.com/australia-news/2026/nov/29/how-can-they-just-vanish-search-for-australias-missing-persons",
+      "source": "The Guardian Australia",
+      "country": "Australia",
+      "source_type": "newspaper",
+      "priority": "standard",
+      "published": "2026-11-29T05:00:48+10:00",
+      "score": 6,
+      "why": "It reads like the setup to a very dry question.",
+      "signals": [
+        "It reads like the setup to a very dry question.",
+        "The question mark makes it feel like the host has paused for the room.",
+        "The specific number gives the line a dry little thud."
+      ],
+      "image": "assets/data/headline-images/how-can-that-many-people-just-vanish-the-endless-search--49a161921b.svg"
     }
   ],
   "feed_errors": [
