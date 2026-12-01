@@ -1,45 +1,44 @@
 {
   "site": "Straddie Headline Open Mic",
-  "date": "2026-11-30",
-  "generated_at": "2026-11-30T12:51:29.620572+10:00",
-  "generated_label": "30 Nov 2026, 12:51 PM AEST",
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T20:04:46.816657+10:00",
+  "generated_label": "01 Dec 2026, 08:04 PM AEST",
   "source_count": 14,
-  "headline_count": 22,
+  "headline_count": 19,
   "headlines": [
     {
-      "id": "how-to-love-darwin-even-in-record-breaking-heat-f348625856",
-      "title": "How to love Darwin even in record-breaking heat",
-      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQZHMtZTZBRVZneGQ2Vk40enZfQWF0YjBCV184eDRTV2NBQUpCamVfeEZTTEV0VkJ4T1VWakFyVXJ1b1pvRVQydGMyS3BJR29iVUQwYnM4aVh1OU9Rd1d6WlhtLUwyTVF5bWRhT2NxS3UxazZvLXZkOUZoNXN3ZVg1MHRPNDNFTkVYMkhtM2hlbk1oOG1JWEVWel93MVF4cmNtMkFGN1VBQXZSbkszajM5czBEWk9xRVBtLTV0S05pTmdfSEw2WVR3NkRndjdFSmpaMlBLckExYnhEN0FkX3lMa3pNdXJlMXdkSHRQRVdndVJTYXdMUUxVeFh4TTlVdF9HODdpQnlwaEtFMUpGNFBUR0dmSQ?oc=5",
+      "id": "dad-threatened-with-deportation-over-bizarre-fugitive-pl-ce966a5a8c",
+      "title": "Dad threatened with deportation over bizarre fugitive plot",
+      "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQa3U0VEZicVFVdU1nV1R3czgwS01VSWtBNlp3YTRrY01wSEtXUlpFVWJqemN4THl0NHR2TTNoV0M0Vk84RlJ1NDREaXZodXAyd0tsejM1VnIyTF9raE5wVXBqNFhBR0pLaWg0Qi1jNi1LcFJKVXdjTE80YWxyOWRsNGpsYk5yNXdWUFREMHBtajc2Z3hobFhPc0Q3VThoM3F5OUlxZkJjTnNxc2lrMEx5aHNxQm9xdjBoMUlfU2p4MnNxc3ZKZVhVTTZiSkRXQ1lxOF9BNGhJc2ZrSHU5YzVsSjBkS1JyMGJ5SWZQLWtjUkpNUjQ0YWNreE5VREtxdEJxbVpLSUdEQVE0b0J1T05DNzlieEs0UkxucFNIOEZnYkVuOVVQNFlXRk9uYWJWTHk5OXRmc1h4eXJlWjR1QmR3Wm9zY0JjVEpQbHp6a1A1UHZxZ0xqX2c?oc=5",
       "source": "NT News",
       "country": "Australia",
       "source_type": "Darwin newspaper / prime front-page target",
       "priority": "prime",
-      "published": "2026-11-28T17:32:21+10:00",
-      "score": 32,
-      "why": "It has the shape of a tiny adventure reported with a straight face.",
+      "published": "2026-12-01T17:40:00+10:00",
+      "score": 34,
+      "why": "The headline is already trying not to laugh.",
       "signals": [
-        "It has the shape of a tiny adventure reported with a straight face.",
-        "It reads like the setup to a very dry question.",
+        "The headline is already trying not to laugh.",
         "Prime NT News target: Darwin front-page energy gets first look."
       ],
-      "image": "assets/data/headline-images/how-to-love-darwin-even-in-record-breaking-heat-f348625856.svg"
+      "image": "assets/data/headline-images/dad-threatened-with-deportation-over-bizarre-fugitive-pl-ce966a5a8c.svg"
     },
     {
-      "id": "significant-wwii-item-stolen-from-darwin-military-museum-09f334877f",
-      "title": "‘Significant’ WWII item stolen from Darwin Military Museum",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNR3k5aTVmNlVKdVBfVUpmZUFRbHo4MDNJQzFFUG1ieHpmMFEwZXRmamJKTG56WjJvT3p5Zjlwem1DWksxY3psbFcxTm9zakxVa2FOTDFjem1CZWVnaG5iNko5RjA1QV82S3ZxdHljWFF2cllpZ25IWmxYeUpMWEZ2LTI5d2I0ZWpRdllZb3BQTDhMNWkxb0FMNVBZYUZlVWw4cDd1bFZ2VWtzaTZUdklHUFJoTjhHeTZ4XzRQZnNVeERzQjNVYnc?oc=5",
+      "id": "naplan-chaos-as-tech-glitch-leaves-thousands-of-students-fcb6dcdb1d",
+      "title": "NAPLAN chaos as tech glitch leaves thousands of students’ scores hidden",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYkxKem1FUjlEdG5yQnZIVXpWZXkzcXpEM2FPYzR3ZTcyMUd5dW1HckVWMWlHWVNqWTRmbGs3dGxzeHZXY3VIejgxbmQwak5IYVNQSGplQ1FaeTFWUTU5UHNmTEVmOEowclg2ZklyX2JIOENOam80NUUzN3FUOTVHenBnU0M0V0k0amJTZnMyRGNTZGFJMjhZNnRwVnZWT1BjdV9BUExIYThJcWxFWjRwRURGZTRfTmp6M2dOU2lYUTZGeGlaWWozS0FTVmhfQQ?oc=5",
       "source": "NT News",
       "country": "Australia",
       "source_type": "Darwin newspaper / prime front-page target",
       "priority": "prime",
-      "published": "2026-11-29T23:30:48+10:00",
-      "score": 31,
-      "why": "It has the shape of a tiny adventure reported with a straight face.",
+      "published": "2026-12-01T15:16:18+10:00",
+      "score": 32,
+      "why": "The word chaos gives it open-mic energy.",
       "signals": [
-        "It has the shape of a tiny adventure reported with a straight face.",
+        "The word chaos gives it open-mic energy.",
         "Prime NT News target: Darwin front-page energy gets first look."
       ],
-      "image": "assets/data/headline-images/significant-wwii-item-stolen-from-darwin-military-museum-09f334877f.svg"
+      "image": "assets/data/headline-images/naplan-chaos-as-tech-glitch-leaves-thousands-of-students-fcb6dcdb1d.svg"
     },
     {
       "id": "darwin-real-estate-the-latest-auction-and-sales-results--138031721a",
@@ -49,7 +48,7 @@
       "country": "Australia",
       "source_type": "Darwin newspaper / prime front-page target",
       "priority": "prime",
-      "published": "2026-11-30T12:47:06+10:00",
+      "published": "2026-12-01T07:08:00+10:00",
       "score": 31,
       "why": "It has the shape of a tiny adventure reported with a straight face.",
       "signals": [
@@ -66,7 +65,7 @@
       "country": "Australia",
       "source_type": "Darwin newspaper / prime front-page target",
       "priority": "prime",
-      "published": "2026-11-30T09:56:31+10:00",
+      "published": "2026-12-01T04:30:00+10:00",
       "score": 31,
       "why": "It has the shape of a tiny adventure reported with a straight face.",
       "signals": [
@@ -126,23 +125,6 @@
         "Offbeat tabloid target: this source is built for odd headline wording."
       ],
       "image": "assets/data/headline-images/m-s-introduces-new-sweet-sandwich-for-christmas-as-shopp-b51e7060b0.svg"
-    },
-    {
-      "id": "cheapest-supermarkets-for-christmas-chocolate-tubs-from--6478a1f0c7",
-      "title": "Cheapest supermarkets for Christmas chocolate tubs – from Roses to Quality Street",
-      "url": "https://www.mirror.co.uk/lifestyle/food-drink/cheapest-supermarkets-christmas-chocolate-tubs-37913231",
-      "source": "Mirror Weird News",
-      "country": "United Kingdom",
-      "source_type": "newspaper offbeat section",
-      "priority": "tabloid-offbeat",
-      "published": "2026-11-25T22:00:00+10:00",
-      "score": 19,
-      "why": "A very ordinary object has wandered into serious news.",
-      "signals": [
-        "A very ordinary object has wandered into serious news.",
-        "Offbeat tabloid target: this source is built for odd headline wording."
-      ],
-      "image": "assets/data/headline-images/cheapest-supermarkets-for-christmas-chocolate-tubs-from--6478a1f0c7.svg"
     },
     {
       "id": "woman-got-letter-saying-mystery-cousin-had-left-a-fortun-e1fd8048b0",
@@ -214,6 +196,23 @@
       "image": "assets/data/headline-images/humans-could-live-over-1-400-years-old-if-we-let-ai-take-b4dd8f0242.svg"
     },
     {
+      "id": "scientists-detect-dozens-of-mysterious-signals-in-search-f18ce8168b",
+      "title": "Scientists detect dozens of mysterious signals in search of aliens that could already be watching Earth",
+      "url": "https://www.dailymail.com/sciencetech/article-16318031/scientists-detect-radio-signals-seti-california.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "source": "Daily Mail Science",
+      "country": "United Kingdom",
+      "source_type": "newspaper science / odd discoveries",
+      "priority": "tabloid",
+      "published": "2026-11-29T12:54:14+10:00",
+      "score": 15,
+      "why": "A wonderfully specific detail has taken centre stage.",
+      "signals": [
+        "A wonderfully specific detail has taken centre stage.",
+        "Tabloid target: ranked up when the wording already has a wobble."
+      ],
+      "image": "assets/data/headline-images/scientists-detect-dozens-of-mysterious-signals-in-search-f18ce8168b.svg"
+    },
+    {
       "id": "forget-oysters-or-dark-chocolate-why-your-partner-s-body-3c19e1b58a",
       "title": "Forget oysters or dark chocolate! Why your partner's BODY ODOUR is the ultimate aphrodisiac, according to science",
       "url": "https://www.dailymail.com/sciencetech/article-16317505/partners-BODY-ODOUR-aphrodisiac-science.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
@@ -249,21 +248,39 @@
       "image": "assets/data/headline-images/meet-the-frankenhamster-scientists-create-bizarre-planim-84622f7b1e.svg"
     },
     {
-      "id": "scientists-detect-dozens-of-mysterious-signals-in-search-f18ce8168b",
-      "title": "Scientists detect dozens of mysterious signals in search of aliens that could already be watching Earth",
-      "url": "https://www.dailymail.com/sciencetech/article-16318031/scientists-detect-radio-signals-seti-california.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "id": "council-disappointed-by-needless-public-toilet-damage-8f83a79488",
+      "title": "Council disappointed by 'needless' public toilet damage",
+      "url": "https://www.rnz.co.nz/news/regional/2929571/council-disappointed-by-needless-public-toilet-damage",
+      "source": "RNZ News",
+      "country": "New Zealand",
+      "source_type": "public broadcaster / print-style newsroom",
+      "priority": "standard",
+      "published": "2026-12-01T14:02:59+10:00",
+      "score": 15,
+      "why": "A household object has somehow reached the news desk.",
+      "signals": [
+        "A household object has somehow reached the news desk.",
+        "A serious-news word is sharing a sentence with something very ordinary."
+      ],
+      "image": "assets/data/headline-images/council-disappointed-by-needless-public-toilet-damage-8f83a79488.svg"
+    },
+    {
+      "id": "are-video-games-sexist-bizarre-study-finds-female-charac-b3b8b21161",
+      "title": "Are video games sexist? Bizarre study finds female characters with larger busts are less likely to carry weapons",
+      "url": "https://www.dailymail.com/sciencetech/article-16332869/video-games-sexist-Bizarre-study.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
       "source": "Daily Mail Science",
       "country": "United Kingdom",
       "source_type": "newspaper science / odd discoveries",
       "priority": "tabloid",
-      "published": "2026-11-29T12:54:14+10:00",
-      "score": 15,
-      "why": "A wonderfully specific detail has taken centre stage.",
+      "published": "2026-12-01T01:43:11+10:00",
+      "score": 14,
+      "why": "The headline is already trying not to laugh.",
       "signals": [
-        "A wonderfully specific detail has taken centre stage.",
+        "The headline is already trying not to laugh.",
+        "The question mark makes it feel like the host has paused for the room.",
         "Tabloid target: ranked up when the wording already has a wobble."
       ],
-      "image": "assets/data/headline-images/scientists-detect-dozens-of-mysterious-signals-in-search-f18ce8168b.svg"
+      "image": "assets/data/headline-images/are-video-games-sexist-bizarre-study-finds-female-charac-b3b8b21161.svg"
     },
     {
       "id": "former-pentagon-contractor-claims-aliens-are-living-amon-00c109fcc4",
@@ -283,101 +300,38 @@
       "image": "assets/data/headline-images/former-pentagon-contractor-claims-aliens-are-living-amon-00c109fcc4.svg"
     },
     {
-      "id": "nine-us-states-struggle-to-restore-power-after-thanksgiv-6e0a63b445",
-      "title": "Nine US states struggle to restore power after Thanksgiving storm as weekend travel chaos looms for millions",
-      "url": "https://www.dailymail.com/sciencetech/article-16326797/thanksgiving-storm-power-outage-east-coast.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "source": "Daily Mail Science",
+      "id": "toy-store-giant-smyths-reports-7-jump-in-revenues-to-2-7-a6a86d2485",
+      "title": "Toy store giant Smyths reports 7% jump in revenues to €2.75bn",
+      "url": "https://www.irishtimes.com/business/2026/11/30/toy-store-giant-smyths-reports-7-jump-in-revenues-to-275bn/",
+      "source": "The Irish Times",
+      "country": "Ireland",
+      "source_type": "newspaper",
+      "priority": "standard",
+      "published": "2026-12-01T02:07:54+10:00",
+      "score": 7,
+      "why": "The scale is doing deadpan comedy.",
+      "signals": [
+        "The scale is doing deadpan comedy."
+      ],
+      "image": "assets/data/headline-images/toy-store-giant-smyths-reports-7-jump-in-revenues-to-2-7-a6a86d2485.svg"
+    },
+    {
+      "id": "my-12-year-old-son-was-attacked-with-a-machete-why-are-y-5816e6f8ec",
+      "title": "My 12-year-old son was attacked with a machete. Why are young boys carrying blades?",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3yz333ejo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
       "country": "United Kingdom",
-      "source_type": "newspaper science / odd discoveries",
-      "priority": "tabloid",
-      "published": "2026-11-28T02:54:11+10:00",
-      "score": 13,
-      "why": "The word chaos gives it open-mic energy.",
-      "signals": [
-        "The word chaos gives it open-mic energy.",
-        "Tabloid target: ranked up when the wording already has a wobble."
-      ],
-      "image": "assets/data/headline-images/nine-us-states-struggle-to-restore-power-after-thanksgiv-6e0a63b445.svg"
-    },
-    {
-      "id": "group-survives-boat-sinking-by-clinging-to-chilly-bin-fo-8ce1041caf",
-      "title": "Group survives boat sinking by clinging to chilly bin for more than an hour",
-      "url": "https://www.rnz.co.nz/news/health/2901842/group-survives-boat-sinking-by-clinging-to-chilly-bin-for-more-than-an-hour",
-      "source": "RNZ News",
-      "country": "New Zealand",
       "source_type": "public broadcaster / print-style newsroom",
       "priority": "standard",
-      "published": "2026-11-30T11:27:49+10:00",
-      "score": 10,
-      "why": "A household object has somehow reached the news desk.",
+      "published": "2026-12-01T16:03:20+10:00",
+      "score": 6,
+      "why": "It reads like the setup to a very dry question.",
       "signals": [
-        "A household object has somehow reached the news desk."
+        "It reads like the setup to a very dry question.",
+        "The question mark makes it feel like the host has paused for the room.",
+        "The specific number gives the line a dry little thud."
       ],
-      "image": "assets/data/headline-images/group-survives-boat-sinking-by-clinging-to-chilly-bin-fo-8ce1041caf.svg"
-    },
-    {
-      "id": "three-youths-spoken-to-over-blenheim-toilet-fires-410451fe9b",
-      "title": "Three youths spoken to over Blenheim toilet fires",
-      "url": "https://www.rnz.co.nz/news/regional/2901699/three-youths-spoken-to-over-blenheim-toilet-fires",
-      "source": "RNZ News",
-      "country": "New Zealand",
-      "source_type": "public broadcaster / print-style newsroom",
-      "priority": "standard",
-      "published": "2026-11-30T10:49:19+10:00",
-      "score": 10,
-      "why": "A household object has somehow reached the news desk.",
-      "signals": [
-        "A household object has somehow reached the news desk."
-      ],
-      "image": "assets/data/headline-images/three-youths-spoken-to-over-blenheim-toilet-fires-410451fe9b.svg"
-    },
-    {
-      "id": "aran-egan-hat-trick-powers-terenure-to-the-top-of-divisi-bb2278de9e",
-      "title": "Aran Egan hat-trick powers Terenure to the top of Division 1A",
-      "url": "https://www.irishtimes.com/sport/rugby/2026/11/29/aran-egan-hat-trick-powers-terenure-to-the-top-of-division-1a/",
-      "source": "The Irish Times",
-      "country": "Ireland",
-      "source_type": "newspaper",
-      "priority": "standard",
-      "published": "2026-11-30T03:55:47+10:00",
-      "score": 10,
-      "why": "A household object has somehow reached the news desk.",
-      "signals": [
-        "A household object has somehow reached the news desk."
-      ],
-      "image": "assets/data/headline-images/aran-egan-hat-trick-powers-terenure-to-the-top-of-divisi-bb2278de9e.svg"
-    },
-    {
-      "id": "sausage-sizzles-to-save-kiwi-lives-290fab9f55",
-      "title": "Sausage sizzles to save Kiwi lives",
-      "url": "https://www.rnz.co.nz/news/emergency/2891273/sausage-sizzles-to-save-kiwi-lives",
-      "source": "RNZ News",
-      "country": "New Zealand",
-      "source_type": "public broadcaster / print-style newsroom",
-      "priority": "standard",
-      "published": "2026-11-30T02:11:01+10:00",
-      "score": 9,
-      "why": "A very ordinary object has wandered into serious news.",
-      "signals": [
-        "A very ordinary object has wandered into serious news."
-      ],
-      "image": "assets/data/headline-images/sausage-sizzles-to-save-kiwi-lives-290fab9f55.svg"
-    },
-    {
-      "id": "behind-the-scenes-at-the-gaiety-panto-fart-joke-or-surpr-866c506655",
-      "title": "Behind the scenes at the Gaiety panto: ‘Fart joke or surprise, if the kids laugh the adults do too’",
-      "url": "https://www.irishtimes.com/culture/stage/2026/11/29/behind-the-scenes-at-the-gaiety-panto-fart-joke-or-surprise-if-the-kids-laugh-the-adults-do-too/",
-      "source": "The Irish Times",
-      "country": "Ireland",
-      "source_type": "newspaper",
-      "priority": "standard",
-      "published": "2026-11-29T15:19:00+10:00",
-      "score": 5,
-      "why": "It has the shape of a tiny adventure reported with a straight face.",
-      "signals": [
-        "It has the shape of a tiny adventure reported with a straight face."
-      ],
-      "image": "assets/data/headline-images/behind-the-scenes-at-the-gaiety-panto-fart-joke-or-surpr-866c506655.svg"
+      "image": "assets/data/headline-images/my-12-year-old-son-was-attacked-with-a-machete-why-are-y-5816e6f8ec.svg"
     }
   ],
   "feed_errors": [
