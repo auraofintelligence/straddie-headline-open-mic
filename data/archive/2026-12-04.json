@@ -1,0 +1,324 @@
+{
+  "site": "Straddie Headline Open Mic",
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T07:04:40.948024+10:00",
+  "generated_label": "04 Dec 2026, 07:04 AM AEST",
+  "source_count": 14,
+  "headline_count": 18,
+  "headlines": [
+    {
+      "id": "ahead-of-schedule-resurgent-palmerston-eye-rare-hat-tric-1c370f7e63",
+      "title": "‘Ahead of schedule’: Resurgent Palmerston eye rare hat-trick",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQSTZtVzRKX0c5NkpFMm9KdTdBMHU0MlNBN3dtczlzTmFpRjdna3ktU3Z3cjAxUFNVRUFhV1Q2clR4N2xOWEhrQ0lrYTY3TXdVUTZMdjBpUkxUZncwN2Z4cnB6T2NWR3N1LVdiTmpmOWYtZFJGMlFOX1VzM0tldGlnYzEtSHlnYTZvREJRUm81c2U2aFdIRHdfbnVmbEMtNXNkUlNaZ0JXNmZKdzhGZV9ld2pqejVuR0lERzFfakIxMU1JcEJOUHYyTWNMYXJjQklfcE1zc0VHVmxyX3JMTW5ONkpOdzdTdlVoTXlxZE9HT280SjREUldmaGxaMU1ZT0FxSnZ4OTZ6QnItbWtW?oc=5",
+      "source": "NT News",
+      "country": "Australia",
+      "source_type": "Darwin newspaper / prime front-page target",
+      "priority": "prime",
+      "published": "2026-12-04T03:22:32+10:00",
+      "score": 34,
+      "why": "A household object has somehow reached the news desk.",
+      "signals": [
+        "A household object has somehow reached the news desk.",
+        "Prime NT News target: Darwin front-page energy gets first look."
+      ],
+      "image": "assets/data/headline-images/ahead-of-schedule-resurgent-palmerston-eye-rare-hat-tric-1c370f7e63.svg"
+    },
+    {
+      "id": "dad-threatened-with-deportation-over-bizarre-fugitive-pl-ce966a5a8c",
+      "title": "Dad threatened with deportation over bizarre fugitive plot",
+      "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQa3U0VEZicVFVdU1nV1R3czgwS01VSWtBNlp3YTRrY01wSEtXUlpFVWJqemN4THl0NHR2TTNoV0M0Vk84RlJ1NDREaXZodXAyd0tsejM1VnIyTF9raE5wVXBqNFhBR0pLaWg0Qi1jNi1LcFJKVXdjTE80YWxyOWRsNGpsYk5yNXdWUFREMHBtajc2Z3hobFhPc0Q3VThoM3F5OUlxZkJjTnNxc2lrMEx5aHNxQm9xdjBoMUlfU2p4MnNxc3ZKZVhVTTZiSkRXQ1lxOF9BNGhJc2ZrSHU5YzVsSjBkS1JyMGJ5SWZQLWtjUkpNUjQ0YWNreE5VREtxdEJxbVpLSUdEQVE0b0J1T05DNzlieEs0UkxucFNIOEZnYkVuOVVQNFlXRk9uYWJWTHk5OXRmc1h4eXJlWjR1QmR3Wm9zY0JjVEpQbHp6a1A1UHZxZ0xqX2c?oc=5",
+      "source": "NT News",
+      "country": "Australia",
+      "source_type": "Darwin newspaper / prime front-page target",
+      "priority": "prime",
+      "published": "2026-12-02T05:19:47+10:00",
+      "score": 34,
+      "why": "The headline is already trying not to laugh.",
+      "signals": [
+        "The headline is already trying not to laugh.",
+        "Prime NT News target: Darwin front-page energy gets first look."
+      ],
+      "image": "assets/data/headline-images/dad-threatened-with-deportation-over-bizarre-fugitive-pl-ce966a5a8c.svg"
+    },
+    {
+      "id": "bizarre-items-drivers-have-found-in-cars-from-false-limb-7331242ecb",
+      "title": "Bizarre items drivers have found in cars – from false limbs to a battered sausage",
+      "url": "https://metro.co.uk/2026/12/01/bizarre-items-drivers-found-cars-false-limbs-a-battered-sausage-29830114/",
+      "source": "Metro Weird News",
+      "country": "United Kingdom",
+      "source_type": "newspaper offbeat section",
+      "priority": "tabloid-offbeat",
+      "published": "2026-12-01T22:15:43+10:00",
+      "score": 27,
+      "why": "The headline is already trying not to laugh.",
+      "signals": [
+        "The headline is already trying not to laugh.",
+        "A very ordinary object has wandered into serious news.",
+        "Offbeat tabloid target: this source is built for odd headline wording."
+      ],
+      "image": "assets/data/headline-images/bizarre-items-drivers-have-found-in-cars-from-false-limb-7331242ecb.svg"
+    },
+    {
+      "id": "2-000-year-old-statue-of-mystery-woman-unearthed-in-impe-0823ab2ad5",
+      "title": "2,000-year-old statue of mystery woman unearthed in impeccable condition",
+      "url": "https://metro.co.uk/2026/12/02/2-000-year-old-statue-mystery-woman-unearthed-impeccable-condition-29831753/",
+      "source": "Metro Weird News",
+      "country": "United Kingdom",
+      "source_type": "newspaper offbeat section",
+      "priority": "tabloid-offbeat",
+      "published": "2026-12-02T23:08:52+10:00",
+      "score": 21,
+      "why": "A mystery is doing a lot of work in a very small sentence.",
+      "signals": [
+        "A mystery is doing a lot of work in a very small sentence.",
+        "The specific number gives the line a dry little thud.",
+        "Offbeat tabloid target: this source is built for odd headline wording."
+      ],
+      "image": "assets/data/headline-images/2-000-year-old-statue-of-mystery-woman-unearthed-in-impe-0823ab2ad5.svg"
+    },
+    {
+      "id": "strange-doorway-and-tool-spotted-on-mars-could-be-proof--fd24fff618",
+      "title": "Strange ‘doorway’ and ‘tool’ spotted on Mars could be ‘proof’ of alien life",
+      "url": "https://metro.co.uk/2026/11/26/structures-spotted-mars-nasa-proof-alien-life-says-ufologist-29821361/",
+      "source": "Metro Weird News",
+      "country": "United Kingdom",
+      "source_type": "newspaper offbeat section",
+      "priority": "tabloid-offbeat",
+      "published": "2026-11-26T23:46:02+10:00",
+      "score": 20,
+      "why": "A wonderfully specific detail has taken centre stage.",
+      "signals": [
+        "A wonderfully specific detail has taken centre stage.",
+        "Offbeat tabloid target: this source is built for odd headline wording."
+      ],
+      "image": "assets/data/headline-images/strange-doorway-and-tool-spotted-on-mars-could-be-proof--fd24fff618.svg"
+    },
+    {
+      "id": "could-this-new-discovery-solve-the-mystery-of-noah-s-ark-208d76faa5",
+      "title": "Could this new discovery solve the mystery of Noah’s Ark?",
+      "url": "https://metro.co.uk/2026/11/24/wood-found-final-resting-place-noahs-ark-matches-old-testament-timeline-29814881/",
+      "source": "Metro Weird News",
+      "country": "United Kingdom",
+      "source_type": "newspaper offbeat section",
+      "priority": "tabloid-offbeat",
+      "published": "2026-11-24T23:46:47+10:00",
+      "score": 20,
+      "why": "A mystery is doing a lot of work in a very small sentence.",
+      "signals": [
+        "A mystery is doing a lot of work in a very small sentence.",
+        "The question mark makes it feel like the host has paused for the room.",
+        "Offbeat tabloid target: this source is built for odd headline wording."
+      ],
+      "image": "assets/data/headline-images/could-this-new-discovery-solve-the-mystery-of-noah-s-ark-208d76faa5.svg"
+    },
+    {
+      "id": "chocolate-fans-demand-celebrations-bring-back-missing-tr-a6b6827100",
+      "title": "Chocolate fans demand Celebrations bring back missing treat to tubs",
+      "url": "https://www.mirror.co.uk/lifestyle/chocolate-fans-demand-celebrations-bring-37817784",
+      "source": "Mirror Weird News",
+      "country": "United Kingdom",
+      "source_type": "newspaper offbeat section",
+      "priority": "tabloid-offbeat",
+      "published": "2026-12-03T17:48:29+10:00",
+      "score": 19,
+      "why": "A very ordinary object has wandered into serious news.",
+      "signals": [
+        "A very ordinary object has wandered into serious news.",
+        "Offbeat tabloid target: this source is built for odd headline wording."
+      ],
+      "image": "assets/data/headline-images/chocolate-fans-demand-celebrations-bring-back-missing-tr-a6b6827100.svg"
+    },
+    {
+      "id": "mystery-of-alexander-the-great-s-tomb-may-finally-be-sol-f8fc14508a",
+      "title": "Mystery of Alexander the Great’s tomb may finally be solved after major discovery",
+      "url": "https://metro.co.uk/2026/11/27/mystery-alexander-greats-tomb-may-finally-solved-major-discovery-29820850/",
+      "source": "Metro Weird News",
+      "country": "United Kingdom",
+      "source_type": "newspaper offbeat section",
+      "priority": "tabloid-offbeat",
+      "published": "2026-11-28T00:55:02+10:00",
+      "score": 19,
+      "why": "A mystery is doing a lot of work in a very small sentence.",
+      "signals": [
+        "A mystery is doing a lot of work in a very small sentence.",
+        "Offbeat tabloid target: this source is built for odd headline wording."
+      ],
+      "image": "assets/data/headline-images/mystery-of-alexander-the-great-s-tomb-may-finally-be-sol-f8fc14508a.svg"
+    },
+    {
+      "id": "darts-legend-who-lives-in-arrow-shaped-mansion-puts-his--642fca63a5",
+      "title": "Darts legend who lives in arrow-shaped mansion puts his amputated toe up for auction",
+      "url": "https://www.dailystar.co.uk/sport/darts/darts-legend-who-lives-arrow-37936821",
+      "source": "Daily Star Weird News",
+      "country": "United Kingdom",
+      "source_type": "newspaper offbeat section",
+      "priority": "tabloid-offbeat",
+      "published": "2026-12-02T22:07:01+10:00",
+      "score": 17,
+      "why": "It has the shape of a tiny adventure reported with a straight face.",
+      "signals": [
+        "It has the shape of a tiny adventure reported with a straight face.",
+        "Offbeat tabloid target: this source is built for odd headline wording."
+      ],
+      "image": "assets/data/headline-images/darts-legend-who-lives-in-arrow-shaped-mansion-puts-his--642fca63a5.svg"
+    },
+    {
+      "id": "scientists-detect-dozens-of-mysterious-signals-in-search-f18ce8168b",
+      "title": "Scientists detect dozens of mysterious signals in search of aliens that could already be watching Earth",
+      "url": "https://www.dailymail.com/sciencetech/article-16318031/scientists-detect-radio-signals-seti-california.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "source": "Daily Mail Science",
+      "country": "United Kingdom",
+      "source_type": "newspaper science / odd discoveries",
+      "priority": "tabloid",
+      "published": "2026-11-29T12:54:14+10:00",
+      "score": 15,
+      "why": "A wonderfully specific detail has taken centre stage.",
+      "signals": [
+        "A wonderfully specific detail has taken centre stage.",
+        "Tabloid target: ranked up when the wording already has a wobble."
+      ],
+      "image": "assets/data/headline-images/scientists-detect-dozens-of-mysterious-signals-in-search-f18ce8168b.svg"
+    },
+    {
+      "id": "forget-oysters-or-dark-chocolate-why-your-partner-s-body-3c19e1b58a",
+      "title": "Forget oysters or dark chocolate! Why your partner's BODY ODOUR is the ultimate aphrodisiac, according to science",
+      "url": "https://www.dailymail.com/sciencetech/article-16317505/partners-BODY-ODOUR-aphrodisiac-science.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "source": "Daily Mail Science",
+      "country": "United Kingdom",
+      "source_type": "newspaper science / odd discoveries",
+      "priority": "tabloid",
+      "published": "2026-11-24T20:12:22+10:00",
+      "score": 15,
+      "why": "A very ordinary object has wandered into serious news.",
+      "signals": [
+        "A very ordinary object has wandered into serious news.",
+        "It reads like the setup to a very dry question.",
+        "Tabloid target: ranked up when the wording already has a wobble."
+      ],
+      "image": "assets/data/headline-images/forget-oysters-or-dark-chocolate-why-your-partner-s-body-3c19e1b58a.svg"
+    },
+    {
+      "id": "are-video-games-sexist-bizarre-study-finds-female-charac-b3b8b21161",
+      "title": "Are video games sexist? Bizarre study finds female characters with larger busts are less likely to carry weapons",
+      "url": "https://www.dailymail.com/sciencetech/article-16332869/video-games-sexist-Bizarre-study.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "source": "Daily Mail Science",
+      "country": "United Kingdom",
+      "source_type": "newspaper science / odd discoveries",
+      "priority": "tabloid",
+      "published": "2026-12-01T01:43:11+10:00",
+      "score": 14,
+      "why": "The headline is already trying not to laugh.",
+      "signals": [
+        "The headline is already trying not to laugh.",
+        "The question mark makes it feel like the host has paused for the room.",
+        "Tabloid target: ranked up when the wording already has a wobble."
+      ],
+      "image": "assets/data/headline-images/are-video-games-sexist-bizarre-study-finds-female-charac-b3b8b21161.svg"
+    },
+    {
+      "id": "travel-chaos-looms-as-fierce-winter-storms-threaten-five-9dde3b49c8",
+      "title": "Travel chaos looms as fierce winter storms threaten five US states with over two feet of snow",
+      "url": "https://www.dailymail.com/sciencetech/article-16340223/winter-storm-travel-chaos-colorado-arizona-nevada-oregon-idaho.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "source": "Daily Mail Science",
+      "country": "United Kingdom",
+      "source_type": "newspaper science / odd discoveries",
+      "priority": "tabloid",
+      "published": "2026-12-03T13:21:51+10:00",
+      "score": 13,
+      "why": "The word chaos gives it open-mic energy.",
+      "signals": [
+        "The word chaos gives it open-mic energy.",
+        "Tabloid target: ranked up when the wording already has a wobble."
+      ],
+      "image": "assets/data/headline-images/travel-chaos-looms-as-fierce-winter-storms-threaten-five-9dde3b49c8.svg"
+    },
+    {
+      "id": "mystery-of-new-jersey-drone-saga-deepens-as-fbi-files-ex-c22633197a",
+      "title": "Mystery of New Jersey drone saga deepens as FBI files expose alarming encounters at US Air Force base",
+      "url": "https://www.dailymail.com/sciencetech/article-16339387/mystery-drone-swarm-wright-patterson-ohio.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "source": "Daily Mail Science",
+      "country": "United Kingdom",
+      "source_type": "newspaper science / odd discoveries",
+      "priority": "tabloid",
+      "published": "2026-12-03T04:40:10+10:00",
+      "score": 13,
+      "why": "A mystery is doing a lot of work in a very small sentence.",
+      "signals": [
+        "A mystery is doing a lot of work in a very small sentence.",
+        "Technology is present, which means dignity may be optional.",
+        "Tabloid target: ranked up when the wording already has a wobble."
+      ],
+      "image": "assets/data/headline-images/mystery-of-new-jersey-drone-saga-deepens-as-fbi-files-ex-c22633197a.svg"
+    },
+    {
+      "id": "blackout-fears-bad-price-signals-and-a-resignation-too-m-f01452cd7f",
+      "title": "Blackout fears, bad price signals and a resignation: too much chaos in energy land | Nils Pratley",
+      "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/03/blackout-fears-bad-price-signals-and-a-resignation-too-much-chaos-in-energy-land",
+      "source": "The Guardian World",
+      "country": "United Kingdom",
+      "source_type": "newspaper",
+      "priority": "standard",
+      "published": "2026-12-04T05:19:47+10:00",
+      "score": 8,
+      "why": "The word chaos gives it open-mic energy.",
+      "signals": [
+        "The word chaos gives it open-mic energy."
+      ],
+      "image": "assets/data/headline-images/blackout-fears-bad-price-signals-and-a-resignation-too-m-f01452cd7f.svg"
+    },
+    {
+      "id": "daniel-wiffen-finishes-seventh-in-400m-freestyle-final-a-179c0720e8",
+      "title": "Daniel Wiffen finishes seventh in 400m freestyle final as Zhang breaks world record",
+      "url": "https://www.irishtimes.com/sport/2026/12/03/daniel-wiffen-finishes-seventh-in-400m-freestyle-final-as-zhang-breaks-world-record/",
+      "source": "The Irish Times",
+      "country": "Ireland",
+      "source_type": "newspaper",
+      "priority": "standard",
+      "published": "2026-12-04T00:21:45+10:00",
+      "score": 7,
+      "why": "It has the shape of a tiny adventure reported with a straight face.",
+      "signals": [
+        "It has the shape of a tiny adventure reported with a straight face."
+      ],
+      "image": "assets/data/headline-images/daniel-wiffen-finishes-seventh-in-400m-freestyle-final-a-179c0720e8.svg"
+    },
+    {
+      "id": "nobel-peace-prize-panel-hit-by-row-over-political-interf-06ade74341",
+      "title": "Nobel Peace Prize panel hit by row over political interference",
+      "url": "https://www.irishtimes.com/world/europe/2026/12/03/nobel-peace-prize-panel-hit-by-row-over-political-interference-clone/",
+      "source": "The Irish Times",
+      "country": "Ireland",
+      "source_type": "newspaper",
+      "priority": "standard",
+      "published": "2026-12-04T00:04:25+10:00",
+      "score": 7,
+      "why": "It turns a small thing into a public argument.",
+      "signals": [
+        "It turns a small thing into a public argument."
+      ],
+      "image": "assets/data/headline-images/nobel-peace-prize-panel-hit-by-row-over-political-interf-06ade74341.svg"
+    },
+    {
+      "id": "a-hedgehog-in-nz-scampered-a-record-breaking-4km-in-one--87499ca099",
+      "title": "A hedgehog in NZ scampered a record-breaking 4km in one night ... and that’s a big worry",
+      "url": "https://www.theguardian.com/environment/2026/dec/03/this-nz-hedgehog-scampered-a-record-breaking-4km-in-one-night-and-thats-a-big-worry",
+      "source": "The Guardian World",
+      "country": "United Kingdom",
+      "source_type": "newspaper",
+      "priority": "standard",
+      "published": "2026-12-03T12:19:42+10:00",
+      "score": 5,
+      "why": "It has the shape of a tiny adventure reported with a straight face.",
+      "signals": [
+        "It has the shape of a tiny adventure reported with a straight face."
+      ],
+      "image": "assets/data/headline-images/a-hedgehog-in-nz-scampered-a-record-breaking-4km-in-one--87499ca099.svg"
+    }
+  ],
+  "feed_errors": [
+    {
+      "source": "The Independent",
+      "error": "not well-formed (invalid token): line 1, column 0"
+    }
+  ]
+}
