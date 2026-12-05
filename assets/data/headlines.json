@@ -1,10 +1,10 @@
 {
   "site": "Straddie Headline Open Mic",
-  "date": "2026-12-04",
-  "generated_at": "2026-12-04T20:44:39.154734+10:00",
-  "generated_label": "04 Dec 2026, 08:44 PM AEST",
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T12:58:58.582598+10:00",
+  "generated_label": "05 Dec 2026, 12:58 PM AEST",
   "source_count": 14,
-  "headline_count": 20,
+  "headline_count": 18,
   "headlines": [
     {
       "id": "ahead-of-schedule-resurgent-palmerston-eye-rare-hat-tric-1c370f7e63",
@@ -94,24 +94,6 @@
       "image": "assets/data/headline-images/strange-doorway-and-tool-spotted-on-mars-could-be-proof--fd24fff618.svg"
     },
     {
-      "id": "could-this-new-discovery-solve-the-mystery-of-noah-s-ark-208d76faa5",
-      "title": "Could this new discovery solve the mystery of Noah’s Ark?",
-      "url": "https://metro.co.uk/2026/11/24/wood-found-final-resting-place-noahs-ark-matches-old-testament-timeline-29814881/",
-      "source": "Metro Weird News",
-      "country": "United Kingdom",
-      "source_type": "newspaper offbeat section",
-      "priority": "tabloid-offbeat",
-      "published": "2026-11-24T23:46:47+10:00",
-      "score": 20,
-      "why": "A mystery is doing a lot of work in a very small sentence.",
-      "signals": [
-        "A mystery is doing a lot of work in a very small sentence.",
-        "The question mark makes it feel like the host has paused for the room.",
-        "Offbeat tabloid target: this source is built for odd headline wording."
-      ],
-      "image": "assets/data/headline-images/could-this-new-discovery-solve-the-mystery-of-noah-s-ark-208d76faa5.svg"
-    },
-    {
       "id": "chocolate-fans-demand-celebrations-bring-back-missing-tr-a6b6827100",
       "title": "Chocolate fans demand Celebrations bring back missing treat to tubs",
       "url": "https://www.mirror.co.uk/lifestyle/chocolate-fans-demand-celebrations-bring-37817784",
@@ -144,6 +126,40 @@
         "Offbeat tabloid target: this source is built for odd headline wording."
       ],
       "image": "assets/data/headline-images/mystery-of-alexander-the-great-s-tomb-may-finally-be-sol-f8fc14508a.svg"
+    },
+    {
+      "id": "britain-s-largest-amazon-depot-prepares-for-christmas-ch-61d90130ef",
+      "title": "Britain's largest Amazon depot prepares for Christmas chaos in dramatic images",
+      "url": "https://www.mirror.co.uk/news/uk-news/amazon-depot-dunfermline-christmas-shopping-37944260",
+      "source": "Mirror Weird News",
+      "country": "United Kingdom",
+      "source_type": "newspaper offbeat section",
+      "priority": "tabloid-offbeat",
+      "published": "2026-12-04T20:19:18+10:00",
+      "score": 18,
+      "why": "The word chaos gives it open-mic energy.",
+      "signals": [
+        "The word chaos gives it open-mic energy.",
+        "Offbeat tabloid target: this source is built for odd headline wording."
+      ],
+      "image": "assets/data/headline-images/britain-s-largest-amazon-depot-prepares-for-christmas-ch-61d90130ef.svg"
+    },
+    {
+      "id": "unimpressed-cat-peers-out-of-hole-in-street-after-gettin-fa75fc4f3c",
+      "title": "Unimpressed cat peers out of hole in street after getting stuck in drainpipe",
+      "url": "https://metro.co.uk/2026/11/25/unimpressed-cat-peers-hole-street-getting-stuck-drainpipe-29817774/",
+      "source": "Metro Weird News",
+      "country": "United Kingdom",
+      "source_type": "newspaper offbeat section",
+      "priority": "tabloid-offbeat",
+      "published": "2026-11-25T22:31:52+10:00",
+      "score": 18,
+      "why": "The second half quietly trips over the first half.",
+      "signals": [
+        "The second half quietly trips over the first half.",
+        "Offbeat tabloid target: this source is built for odd headline wording."
+      ],
+      "image": "assets/data/headline-images/unimpressed-cat-peers-out-of-hole-in-street-after-gettin-fa75fc4f3c.svg"
     },
     {
       "id": "nasa-contractor-admits-trying-to-flog-stolen-30k-lunar-r-825e2984ff",
@@ -197,6 +213,40 @@
       "image": "assets/data/headline-images/scientists-detect-dozens-of-mysterious-signals-in-search-f18ce8168b.svg"
     },
     {
+      "id": "mystery-drones-return-to-terrorize-us-east-coast-as-flee-66cf2bd03a",
+      "title": "Mystery drones return to terrorize US East Coast as fleets of glowing UFOs dominate the skies",
+      "url": "https://www.dailymail.com/sciencetech/article-16345589/mysterious-drones-new-jersey-sightings.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "source": "Daily Mail Science",
+      "country": "United Kingdom",
+      "source_type": "newspaper science / odd discoveries",
+      "priority": "tabloid",
+      "published": "2026-12-05T04:36:34+10:00",
+      "score": 14,
+      "why": "A mystery is doing a lot of work in a very small sentence.",
+      "signals": [
+        "A mystery is doing a lot of work in a very small sentence.",
+        "Tabloid target: ranked up when the wording already has a wobble."
+      ],
+      "image": "assets/data/headline-images/mystery-drones-return-to-terrorize-us-east-coast-as-flee-66cf2bd03a.svg"
+    },
+    {
+      "id": "forget-smaug-scientists-discover-a-real-life-dragon-dino-b1fa62b982",
+      "title": "Forget Smaug! Scientists discover a real-life 'dragon dinosaur' that could rewrite the history of T. rex",
+      "url": "https://www.dailymail.com/sciencetech/article-16344801/Smaug-dragon-dinosaur-history-T-rex.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "source": "Daily Mail Science",
+      "country": "United Kingdom",
+      "source_type": "newspaper science / odd discoveries",
+      "priority": "tabloid",
+      "published": "2026-12-05T01:37:49+10:00",
+      "score": 14,
+      "why": "The object list sounds like someone shuffled three different stories together.",
+      "signals": [
+        "The object list sounds like someone shuffled three different stories together.",
+        "Tabloid target: ranked up when the wording already has a wobble."
+      ],
+      "image": "assets/data/headline-images/forget-smaug-scientists-discover-a-real-life-dragon-dino-b1fa62b982.svg"
+    },
+    {
       "id": "are-video-games-sexist-bizarre-study-finds-female-charac-b3b8b21161",
       "title": "Are video games sexist? Bizarre study finds female characters with larger busts are less likely to carry weapons",
       "url": "https://www.dailymail.com/sciencetech/article-16332869/video-games-sexist-Bizarre-study.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
@@ -213,23 +263,6 @@
         "Tabloid target: ranked up when the wording already has a wobble."
       ],
       "image": "assets/data/headline-images/are-video-games-sexist-bizarre-study-finds-female-charac-b3b8b21161.svg"
-    },
-    {
-      "id": "forget-smaug-scientists-discover-a-real-life-dragon-dino-b1fa62b982",
-      "title": "Forget Smaug! Scientists discover a real-life 'dragon dinosaur' that could rewrite the history of T. rex",
-      "url": "https://www.dailymail.com/sciencetech/article-16344801/Smaug-dragon-dinosaur-history-T-rex.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "source": "Daily Mail Science",
-      "country": "United Kingdom",
-      "source_type": "newspaper science / odd discoveries",
-      "priority": "tabloid",
-      "published": "2026-12-04T20:40:15+10:00",
-      "score": 14,
-      "why": "The object list sounds like someone shuffled three different stories together.",
-      "signals": [
-        "The object list sounds like someone shuffled three different stories together.",
-        "Tabloid target: ranked up when the wording already has a wobble."
-      ],
-      "image": "assets/data/headline-images/forget-smaug-scientists-discover-a-real-life-dragon-dino-b1fa62b982.svg"
     },
     {
       "id": "travel-chaos-looms-as-fierce-winter-storms-threaten-five-9dde3b49c8",
@@ -249,94 +282,27 @@
       "image": "assets/data/headline-images/travel-chaos-looms-as-fierce-winter-storms-threaten-five-9dde3b49c8.svg"
     },
     {
-      "id": "mystery-of-new-jersey-drone-saga-deepens-as-fbi-files-ex-c22633197a",
-      "title": "Mystery of New Jersey drone saga deepens as FBI files expose alarming encounters at US Air Force base",
-      "url": "https://www.dailymail.com/sciencetech/article-16339387/mystery-drone-swarm-wright-patterson-ohio.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "source": "Daily Mail Science",
-      "country": "United Kingdom",
-      "source_type": "newspaper science / odd discoveries",
-      "priority": "tabloid",
-      "published": "2026-12-03T04:40:10+10:00",
-      "score": 13,
-      "why": "A mystery is doing a lot of work in a very small sentence.",
-      "signals": [
-        "A mystery is doing a lot of work in a very small sentence.",
-        "Technology is present, which means dignity may be optional.",
-        "Tabloid target: ranked up when the wording already has a wobble."
-      ],
-      "image": "assets/data/headline-images/mystery-of-new-jersey-drone-saga-deepens-as-fbi-files-ex-c22633197a.svg"
-    },
-    {
-      "id": "the-record-breaking-year-of-uk-weather-and-what-2027-has-3ae7cec2d8",
-      "title": "The record-breaking year of UK weather, and what 2027 has in store",
-      "url": "https://www.bbc.co.uk/weather/articles/ck4gn6504462o?at_medium=RSS&at_campaign=rss",
+      "id": "woman-claims-12m-lottery-prize-six-months-after-ticket-t-581cf87716",
+      "title": "Woman claims £12m lottery prize six months after ticket thrown in bin",
+      "url": "https://www.bbc.co.uk/news/articles/ckdd1g1l4zg4o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "country": "United Kingdom",
       "source_type": "public broadcaster / print-style newsroom",
       "priority": "standard",
-      "published": "2026-12-04T10:56:00+10:00",
-      "score": 9,
-      "why": "It has the shape of a tiny adventure reported with a straight face.",
+      "published": "2026-12-05T06:19:27+10:00",
+      "score": 10,
+      "why": "A household object has somehow reached the news desk.",
       "signals": [
-        "It has the shape of a tiny adventure reported with a straight face.",
-        "The specific number gives the line a dry little thud."
+        "A household object has somehow reached the news desk."
       ],
-      "image": "assets/data/headline-images/the-record-breaking-year-of-uk-weather-and-what-2027-has-3ae7cec2d8.svg"
-    },
-    {
-      "id": "watch-packages-stolen-from-doorways-tracked-by-bbc-c2f4cccd9e",
-      "title": "Watch: Packages stolen from doorways tracked by BBC",
-      "url": "https://www.bbc.co.uk/news/videos/cm752x3l25eno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "country": "United Kingdom",
-      "source_type": "public broadcaster / print-style newsroom",
-      "priority": "standard",
-      "published": "2026-12-04T15:59:48+10:00",
-      "score": 7,
-      "why": "It has the shape of a tiny adventure reported with a straight face.",
-      "signals": [
-        "It has the shape of a tiny adventure reported with a straight face."
-      ],
-      "image": "assets/data/headline-images/watch-packages-stolen-from-doorways-tracked-by-bbc-c2f4cccd9e.svg"
-    },
-    {
-      "id": "number-of-billionaires-hits-record-high-banking-giant-sa-cc2fd0165d",
-      "title": "Number of billionaires hits record high, banking giant says",
-      "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "country": "United Kingdom",
-      "source_type": "public broadcaster / print-style newsroom",
-      "priority": "standard",
-      "published": "2026-12-04T11:51:56+10:00",
-      "score": 7,
-      "why": "The scale is doing deadpan comedy.",
-      "signals": [
-        "The scale is doing deadpan comedy."
-      ],
-      "image": "assets/data/headline-images/number-of-billionaires-hits-record-high-banking-giant-sa-cc2fd0165d.svg"
-    },
-    {
-      "id": "turkey-says-its-ancient-treasures-were-stolen-it-s-her-j-8fcc2478a5",
-      "title": "Turkey Says Its Ancient Treasures Were Stolen. It’s Her Job to Get them Back.",
-      "url": "https://www.nytimes.com/2026/12/04/world/europe/turkey-antiquities.html",
-      "source": "The New York Times",
-      "country": "United States",
-      "source_type": "newspaper",
-      "priority": "standard",
-      "published": "2026-12-04T15:01:07+10:00",
-      "score": 7,
-      "why": "It has the shape of a tiny adventure reported with a straight face.",
-      "signals": [
-        "It has the shape of a tiny adventure reported with a straight face."
-      ],
-      "image": "assets/data/headline-images/turkey-says-its-ancient-treasures-were-stolen-it-s-her-j-8fcc2478a5.svg"
+      "image": "assets/data/headline-images/woman-claims-12m-lottery-prize-six-months-after-ticket-t-581cf87716.svg"
     },
     {
       "id": "coles-and-woolworths-illegally-misled-customers-on-price-32aa287998",
       "title": "Coles and Woolworths illegally misled customers on prices. You can bet your Tiny Teddy they’re still playing tricks",
       "url": "https://www.theguardian.com/australia-news/2026/dec/04/coles-and-woolworths-illegally-misled-customers-on-prices-you-can-bet-your-tiny-teddy-theyre-still-playing-tricks",
-      "source": "The Guardian Australia",
-      "country": "Australia",
+      "source": "The Guardian World",
+      "country": "United Kingdom",
       "source_type": "newspaper",
       "priority": "standard",
       "published": "2026-12-04T15:42:14+10:00",
