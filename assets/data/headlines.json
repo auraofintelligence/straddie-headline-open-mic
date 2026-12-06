@@ -1,10 +1,10 @@
 {
   "site": "Straddie Headline Open Mic",
-  "date": "2026-12-05",
-  "generated_at": "2026-12-05T12:58:58.582598+10:00",
-  "generated_label": "05 Dec 2026, 12:58 PM AEST",
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T12:33:37.065300+10:00",
+  "generated_label": "06 Dec 2026, 12:33 PM AEST",
   "source_count": 14,
-  "headline_count": 18,
+  "headline_count": 19,
   "headlines": [
     {
       "id": "ahead-of-schedule-resurgent-palmerston-eye-rare-hat-tric-1c370f7e63",
@@ -24,21 +24,21 @@
       "image": "assets/data/headline-images/ahead-of-schedule-resurgent-palmerston-eye-rare-hat-tric-1c370f7e63.svg"
     },
     {
-      "id": "mystery-remains-as-two-claim-powerball-win-29d1ed10c0",
-      "title": "Mystery remains as two claim Powerball win",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQN29KRmRZbUtSTS1POVJJVEluVGtXRXBvaUl3ZEg4a1AtRVhuVkxxbksxUjdnMjlYV2JwYUQ2ak44aUpuN3lQMEtUQmtYM1BLWjc0a0pTRjNUaHdqaUtoYjhiWnVrLUk5ay0zRU02LXo0UW9qcU5TaTkyNHBHN2IxdW5tSjdMeHlqdXRVNVlKcVVkVWVlZkwxX1RxWVNnWmNWVlpYNzV6RThNMlNGM0szNEtQM3BfTXBlSzA1S0dOOTdPcGRGTkstUHpOcGJhXzNFd1VPOTFsNVR3U0N0R01TZEdhOWdSNzQ?oc=5",
+      "id": "darwin-real-estate-the-latest-auction-and-sales-results--d5705ee04e",
+      "title": "Darwin real estate: The latest auction and sales results for week ending December 5",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNT2xBd2NPUl80S2dFQ2tNeFp3MUpfcXlHOFZfV24zT1c4NUZ3Nm15dllicF9IdHV3QU13eFNyLWtZSDFoLWdnb2tIWEZ5VVZaVnEtRlJBbnR5dzRLUzkxMWJSb1FnVERCRUxvYXVLVGNOY3laa1BFT3QtaDkyTzFDV0JEYVJSNjhLOXUwZGQwUnI0S24yejVkYkFTVVRRN3FOWDlJdXZidXVsQVZBcTZpN3FzR3kyYmFHRzBWYm1nU01JdUtsVFM2emkwaVdrQVFPM09qek1adk9hOEh0RWFNMXV6NnZRSmoxcVpOTkxRaTZDZVVhdlVPRFRKUjhINkJqa1c0dXNfMjhnR0lMNUJMQnhKeGZDUQ?oc=5",
       "source": "NT News",
       "country": "Australia",
       "source_type": "Darwin newspaper / prime front-page target",
       "priority": "prime",
-      "published": "2026-12-04T08:51:07+10:00",
-      "score": 33,
-      "why": "A mystery is doing a lot of work in a very small sentence.",
+      "published": "2026-12-06T10:55:32+10:00",
+      "score": 31,
+      "why": "It has the shape of a tiny adventure reported with a straight face.",
       "signals": [
-        "A mystery is doing a lot of work in a very small sentence.",
+        "It has the shape of a tiny adventure reported with a straight face.",
         "Prime NT News target: Darwin front-page energy gets first look."
       ],
-      "image": "assets/data/headline-images/mystery-remains-as-two-claim-powerball-win-29d1ed10c0.svg"
+      "image": "assets/data/headline-images/darwin-real-estate-the-latest-auction-and-sales-results--d5705ee04e.svg"
     },
     {
       "id": "bizarre-items-drivers-have-found-in-cars-from-false-limb-7331242ecb",
@@ -143,23 +143,6 @@
         "Offbeat tabloid target: this source is built for odd headline wording."
       ],
       "image": "assets/data/headline-images/britain-s-largest-amazon-depot-prepares-for-christmas-ch-61d90130ef.svg"
-    },
-    {
-      "id": "unimpressed-cat-peers-out-of-hole-in-street-after-gettin-fa75fc4f3c",
-      "title": "Unimpressed cat peers out of hole in street after getting stuck in drainpipe",
-      "url": "https://metro.co.uk/2026/11/25/unimpressed-cat-peers-hole-street-getting-stuck-drainpipe-29817774/",
-      "source": "Metro Weird News",
-      "country": "United Kingdom",
-      "source_type": "newspaper offbeat section",
-      "priority": "tabloid-offbeat",
-      "published": "2026-11-25T22:31:52+10:00",
-      "score": 18,
-      "why": "The second half quietly trips over the first half.",
-      "signals": [
-        "The second half quietly trips over the first half.",
-        "Offbeat tabloid target: this source is built for odd headline wording."
-      ],
-      "image": "assets/data/headline-images/unimpressed-cat-peers-out-of-hole-in-street-after-gettin-fa75fc4f3c.svg"
     },
     {
       "id": "nasa-contractor-admits-trying-to-flog-stolen-30k-lunar-r-825e2984ff",
@@ -282,27 +265,59 @@
       "image": "assets/data/headline-images/travel-chaos-looms-as-fierce-winter-storms-threaten-five-9dde3b49c8.svg"
     },
     {
-      "id": "woman-claims-12m-lottery-prize-six-months-after-ticket-t-581cf87716",
-      "title": "Woman claims £12m lottery prize six months after ticket thrown in bin",
-      "url": "https://www.bbc.co.uk/news/articles/ckdd1g1l4zg4o?at_medium=RSS&at_campaign=rss",
+      "id": "sober-man-s-mince-pie-bite-sparks-label-appeal-a216791894",
+      "title": "Sober man's mince pie bite sparks label appeal",
+      "url": "https://www.bbc.co.uk/news/articles/ckn90j9j0prjo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "country": "United Kingdom",
       "source_type": "public broadcaster / print-style newsroom",
       "priority": "standard",
-      "published": "2026-12-05T06:19:27+10:00",
-      "score": 10,
-      "why": "A household object has somehow reached the news desk.",
+      "published": "2026-11-29T16:41:39+10:00",
+      "score": 9,
+      "why": "A very ordinary object has wandered into serious news.",
       "signals": [
-        "A household object has somehow reached the news desk."
+        "A very ordinary object has wandered into serious news."
       ],
-      "image": "assets/data/headline-images/woman-claims-12m-lottery-prize-six-months-after-ticket-t-581cf87716.svg"
+      "image": "assets/data/headline-images/sober-man-s-mince-pie-bite-sparks-label-appeal-a216791894.svg"
+    },
+    {
+      "id": "chaos-confusion-and-a-game-that-nearly-didn-t-happen-ef8ffc4738",
+      "title": "Chaos, confusion and a game that nearly didn't happen",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cj62pdvd1zyeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "country": "United Kingdom",
+      "source_type": "public broadcaster / print-style newsroom",
+      "priority": "standard",
+      "published": "2026-12-06T08:58:35+10:00",
+      "score": 8,
+      "why": "The word chaos gives it open-mic energy.",
+      "signals": [
+        "The word chaos gives it open-mic energy."
+      ],
+      "image": "assets/data/headline-images/chaos-confusion-and-a-game-that-nearly-didn-t-happen-ef8ffc4738.svg"
+    },
+    {
+      "id": "germany-returns-lost-stone-age-artefacts-stolen-from-gre-88fa45e7c3",
+      "title": "Germany returns ‘lost’ stone age artefacts stolen from Greece by Nazi official",
+      "url": "https://www.theguardian.com/science/2026/dec/05/germany-returns-lost-prehistoric-artefacts-to-greece",
+      "source": "The Guardian World",
+      "country": "United Kingdom",
+      "source_type": "newspaper",
+      "priority": "standard",
+      "published": "2026-12-06T00:07:48+10:00",
+      "score": 7,
+      "why": "It has the shape of a tiny adventure reported with a straight face.",
+      "signals": [
+        "It has the shape of a tiny adventure reported with a straight face."
+      ],
+      "image": "assets/data/headline-images/germany-returns-lost-stone-age-artefacts-stolen-from-gre-88fa45e7c3.svg"
     },
     {
       "id": "coles-and-woolworths-illegally-misled-customers-on-price-32aa287998",
       "title": "Coles and Woolworths illegally misled customers on prices. You can bet your Tiny Teddy they’re still playing tricks",
       "url": "https://www.theguardian.com/australia-news/2026/dec/04/coles-and-woolworths-illegally-misled-customers-on-prices-you-can-bet-your-tiny-teddy-theyre-still-playing-tricks",
-      "source": "The Guardian World",
-      "country": "United Kingdom",
+      "source": "The Guardian Australia",
+      "country": "Australia",
       "source_type": "newspaper",
       "priority": "standard",
       "published": "2026-12-04T15:42:14+10:00",
