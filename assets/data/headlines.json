@@ -1,28 +1,11 @@
 {
   "site": "Straddie Headline Open Mic",
-  "date": "2026-12-06",
-  "generated_at": "2026-12-06T12:33:37.065300+10:00",
-  "generated_label": "06 Dec 2026, 12:33 PM AEST",
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T12:45:37.691695+10:00",
+  "generated_label": "07 Dec 2026, 12:45 PM AEST",
   "source_count": 14,
-  "headline_count": 19,
+  "headline_count": 15,
   "headlines": [
-    {
-      "id": "ahead-of-schedule-resurgent-palmerston-eye-rare-hat-tric-1c370f7e63",
-      "title": "‘Ahead of schedule’: Resurgent Palmerston eye rare hat-trick",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQSTZtVzRKX0c5NkpFMm9KdTdBMHU0MlNBN3dtczlzTmFpRjdna3ktU3Z3cjAxUFNVRUFhV1Q2clR4N2xOWEhrQ0lrYTY3TXdVUTZMdjBpUkxUZncwN2Z4cnB6T2NWR3N1LVdiTmpmOWYtZFJGMlFOX1VzM0tldGlnYzEtSHlnYTZvREJRUm81c2U2aFdIRHdfbnVmbEMtNXNkUlNaZ0JXNmZKdzhGZV9ld2pqejVuR0lERzFfakIxMU1JcEJOUHYyTWNMYXJjQklfcE1zc0VHVmxyX3JMTW5ONkpOdzdTdlVoTXlxZE9HT280SjREUldmaGxaMU1ZT0FxSnZ4OTZ6QnItbWtW?oc=5",
-      "source": "NT News",
-      "country": "Australia",
-      "source_type": "Darwin newspaper / prime front-page target",
-      "priority": "prime",
-      "published": "2026-12-04T03:22:32+10:00",
-      "score": 34,
-      "why": "A household object has somehow reached the news desk.",
-      "signals": [
-        "A household object has somehow reached the news desk.",
-        "Prime NT News target: Darwin front-page energy gets first look."
-      ],
-      "image": "assets/data/headline-images/ahead-of-schedule-resurgent-palmerston-eye-rare-hat-tric-1c370f7e63.svg"
-    },
     {
       "id": "darwin-real-estate-the-latest-auction-and-sales-results--d5705ee04e",
       "title": "Darwin real estate: The latest auction and sales results for week ending December 5",
@@ -31,7 +14,7 @@
       "country": "Australia",
       "source_type": "Darwin newspaper / prime front-page target",
       "priority": "prime",
-      "published": "2026-12-06T10:55:32+10:00",
+      "published": "2026-12-06T11:15:00+10:00",
       "score": 31,
       "why": "It has the shape of a tiny adventure reported with a straight face.",
       "signals": [
@@ -75,23 +58,6 @@
         "Offbeat tabloid target: this source is built for odd headline wording."
       ],
       "image": "assets/data/headline-images/2-000-year-old-statue-of-mystery-woman-unearthed-in-impe-0823ab2ad5.svg"
-    },
-    {
-      "id": "strange-doorway-and-tool-spotted-on-mars-could-be-proof--fd24fff618",
-      "title": "Strange ‘doorway’ and ‘tool’ spotted on Mars could be ‘proof’ of alien life",
-      "url": "https://metro.co.uk/2026/11/26/structures-spotted-mars-nasa-proof-alien-life-says-ufologist-29821361/",
-      "source": "Metro Weird News",
-      "country": "United Kingdom",
-      "source_type": "newspaper offbeat section",
-      "priority": "tabloid-offbeat",
-      "published": "2026-11-26T23:46:02+10:00",
-      "score": 20,
-      "why": "A wonderfully specific detail has taken centre stage.",
-      "signals": [
-        "A wonderfully specific detail has taken centre stage.",
-        "Offbeat tabloid target: this source is built for odd headline wording."
-      ],
-      "image": "assets/data/headline-images/strange-doorway-and-tool-spotted-on-mars-could-be-proof--fd24fff618.svg"
     },
     {
       "id": "chocolate-fans-demand-celebrations-bring-back-missing-tr-a6b6827100",
@@ -160,23 +126,6 @@
         "Offbeat tabloid target: this source is built for odd headline wording."
       ],
       "image": "assets/data/headline-images/nasa-contractor-admits-trying-to-flog-stolen-30k-lunar-r-825e2984ff.svg"
-    },
-    {
-      "id": "darts-legend-who-lives-in-arrow-shaped-mansion-puts-his--642fca63a5",
-      "title": "Darts legend who lives in arrow-shaped mansion puts his amputated toe up for auction",
-      "url": "https://www.dailystar.co.uk/sport/darts/darts-legend-who-lives-arrow-37936821",
-      "source": "Daily Star Weird News",
-      "country": "United Kingdom",
-      "source_type": "newspaper offbeat section",
-      "priority": "tabloid-offbeat",
-      "published": "2026-12-02T22:07:01+10:00",
-      "score": 17,
-      "why": "It has the shape of a tiny adventure reported with a straight face.",
-      "signals": [
-        "It has the shape of a tiny adventure reported with a straight face.",
-        "Offbeat tabloid target: this source is built for odd headline wording."
-      ],
-      "image": "assets/data/headline-images/darts-legend-who-lives-in-arrow-shaped-mansion-puts-his--642fca63a5.svg"
     },
     {
       "id": "scientists-detect-dozens-of-mysterious-signals-in-search-f18ce8168b",
@@ -265,52 +214,36 @@
       "image": "assets/data/headline-images/travel-chaos-looms-as-fierce-winter-storms-threaten-five-9dde3b49c8.svg"
     },
     {
-      "id": "sober-man-s-mince-pie-bite-sparks-label-appeal-a216791894",
-      "title": "Sober man's mince pie bite sparks label appeal",
-      "url": "https://www.bbc.co.uk/news/articles/ckn90j9j0prjo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "country": "United Kingdom",
+      "id": "christmas-flight-chaos-looms-as-qantaslink-pilots-threat-95ef0e0dae",
+      "title": "Christmas flight chaos looms as QantasLink pilots threaten strike action",
+      "url": "https://www.abc.net.au/news/2026-12-07/christmas-travel-disruption-looms-qantaslink-pilot-strike/107468886",
+      "source": "ABC News",
+      "country": "Australia",
       "source_type": "public broadcaster / print-style newsroom",
       "priority": "standard",
-      "published": "2026-11-29T16:41:39+10:00",
-      "score": 9,
-      "why": "A very ordinary object has wandered into serious news.",
-      "signals": [
-        "A very ordinary object has wandered into serious news."
-      ],
-      "image": "assets/data/headline-images/sober-man-s-mince-pie-bite-sparks-label-appeal-a216791894.svg"
-    },
-    {
-      "id": "chaos-confusion-and-a-game-that-nearly-didn-t-happen-ef8ffc4738",
-      "title": "Chaos, confusion and a game that nearly didn't happen",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cj62pdvd1zyeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "country": "United Kingdom",
-      "source_type": "public broadcaster / print-style newsroom",
-      "priority": "standard",
-      "published": "2026-12-06T08:58:35+10:00",
+      "published": "2026-12-07T11:49:50+10:00",
       "score": 8,
       "why": "The word chaos gives it open-mic energy.",
       "signals": [
         "The word chaos gives it open-mic energy."
       ],
-      "image": "assets/data/headline-images/chaos-confusion-and-a-game-that-nearly-didn-t-happen-ef8ffc4738.svg"
+      "image": "assets/data/headline-images/christmas-flight-chaos-looms-as-qantaslink-pilots-threat-95ef0e0dae.svg"
     },
     {
-      "id": "germany-returns-lost-stone-age-artefacts-stolen-from-gre-88fa45e7c3",
-      "title": "Germany returns ‘lost’ stone age artefacts stolen from Greece by Nazi official",
-      "url": "https://www.theguardian.com/science/2026/dec/05/germany-returns-lost-prehistoric-artefacts-to-greece",
+      "id": "sydney-auction-clearance-rate-remains-at-six-year-low-be-190eef4f55",
+      "title": "Sydney auction clearance rate remains at six-year low before Reserve Bank meeting",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/07/sydney-auction-clearance-rate-remains-on-six-year-low-ahead-of-reserve-bank-meeting",
       "source": "The Guardian World",
       "country": "United Kingdom",
       "source_type": "newspaper",
       "priority": "standard",
-      "published": "2026-12-06T00:07:48+10:00",
+      "published": "2026-12-07T00:00:59+10:00",
       "score": 7,
       "why": "It has the shape of a tiny adventure reported with a straight face.",
       "signals": [
         "It has the shape of a tiny adventure reported with a straight face."
       ],
-      "image": "assets/data/headline-images/germany-returns-lost-stone-age-artefacts-stolen-from-gre-88fa45e7c3.svg"
+      "image": "assets/data/headline-images/sydney-auction-clearance-rate-remains-at-six-year-low-be-190eef4f55.svg"
     },
     {
       "id": "coles-and-woolworths-illegally-misled-customers-on-price-32aa287998",
