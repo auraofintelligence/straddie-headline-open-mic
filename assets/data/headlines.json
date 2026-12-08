@@ -1,27 +1,44 @@
 {
   "site": "Straddie Headline Open Mic",
-  "date": "2026-12-07",
-  "generated_at": "2026-12-07T12:45:37.691695+10:00",
-  "generated_label": "07 Dec 2026, 12:45 PM AEST",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T17:12:31.550928+10:00",
+  "generated_label": "08 Dec 2026, 05:12 PM AEST",
   "source_count": 14,
-  "headline_count": 15,
+  "headline_count": 19,
   "headlines": [
     {
-      "id": "darwin-real-estate-the-latest-auction-and-sales-results--d5705ee04e",
-      "title": "Darwin real estate: The latest auction and sales results for week ending December 5",
-      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNT2xBd2NPUl80S2dFQ2tNeFp3MUpfcXlHOFZfV24zT1c4NUZ3Nm15dllicF9IdHV3QU13eFNyLWtZSDFoLWdnb2tIWEZ5VVZaVnEtRlJBbnR5dzRLUzkxMWJSb1FnVERCRUxvYXVLVGNOY3laa1BFT3QtaDkyTzFDV0JEYVJSNjhLOXUwZGQwUnI0S24yejVkYkFTVVRRN3FOWDlJdXZidXVsQVZBcTZpN3FzR3kyYmFHRzBWYm1nU01JdUtsVFM2emkwaVdrQVFPM09qek1adk9hOEh0RWFNMXV6NnZRSmoxcVpOTkxRaTZDZVVhdlVPRFRKUjhINkJqa1c0dXNfMjhnR0lMNUJMQnhKeGZDUQ?oc=5",
+      "id": "darwin-real-estate-the-latest-auction-and-sales-results--2f5a9838a6",
+      "title": "Darwin real estate: The latest auction and sales results for week ending December 6",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNZEZ0UzctemVXUjZnTVN4bUZ5ZEFyeG50NUZCYl9YWXktMHNQM0RfT182RTJySzAxcFhhNDdibUtZOXcxSmtRVU1rRW0tWmY2emtzVEVxRVJuVW5CU01EWjIzT0R0bDUzaUwxRmpSaklrb3dpNGR6MDZrV0JBYWV1QXpkTWNETVpBY1VGV1h4ZEVVLVM5c1JwRzZBNkJRZk9aNHAxMERDUzdoQmo0a1Z4bDJJR2NHdl92RUtQQmdSUXV5VUV4TEJLTEFNa09QZWNZX0tCNUNqdGFNaXJqRWpkcHJRN0JkaVJiNy1Kc2RWbkE1amtudUwzakxjWXRCUWtaYzdTdk5TTVhyay1pWjlzdTczSHhGZw?oc=5",
       "source": "NT News",
       "country": "Australia",
       "source_type": "Darwin newspaper / prime front-page target",
       "priority": "prime",
-      "published": "2026-12-06T11:15:00+10:00",
+      "published": "2026-12-08T04:30:00+10:00",
       "score": 31,
       "why": "It has the shape of a tiny adventure reported with a straight face.",
       "signals": [
         "It has the shape of a tiny adventure reported with a straight face.",
         "Prime NT News target: Darwin front-page energy gets first look."
       ],
-      "image": "assets/data/headline-images/darwin-real-estate-the-latest-auction-and-sales-results--d5705ee04e.svg"
+      "image": "assets/data/headline-images/darwin-real-estate-the-latest-auction-and-sales-results--2f5a9838a6.svg"
+    },
+    {
+      "id": "car-giant-hit-hard-by-new-aus-privacy-laws-01fbb25615",
+      "title": "Car giant hit hard by new Aus privacy laws",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPR18zNVFwN1d6d1BLSjBIM3hkdlRSVHA1aElrZzlZLUIxb1licFRaNldjWGM1S3VfNGt6czJ0c0w4d05SUWRsakJHODJqQmNETC1XeGc4VkdlTzJfOWp5Sk9wQW5JSkRaYTlFQnJHcDhwTldCT0I1R2lHaXlwVElTRHI1dFljb3gyRGl3cDVPb1MwdmdSYXhuVTFsaEJNZGNrLXNLUTF1Qm82UnY5Mzdob0hZNUJDdFhNVnhBTVJtRVljN01Zd1dYc2x1V0ZIdDNr?oc=5",
+      "source": "NT News",
+      "country": "Australia",
+      "source_type": "Darwin newspaper / prime front-page target",
+      "priority": "prime",
+      "published": "2026-12-08T13:02:40+10:00",
+      "score": 31,
+      "why": "The scale is doing deadpan comedy.",
+      "signals": [
+        "The scale is doing deadpan comedy.",
+        "Prime NT News target: Darwin front-page energy gets first look."
+      ],
+      "image": "assets/data/headline-images/car-giant-hit-hard-by-new-aus-privacy-laws-01fbb25615.svg"
     },
     {
       "id": "bizarre-items-drivers-have-found-in-cars-from-false-limb-7331242ecb",
@@ -42,6 +59,24 @@
       "image": "assets/data/headline-images/bizarre-items-drivers-have-found-in-cars-from-false-limb-7331242ecb.svg"
     },
     {
+      "id": "bizarre-story-of-giant-christmas-goat-which-has-been-bur-f321ed49de",
+      "title": "Bizarre story of giant Christmas goat which has been burned, run over and shot",
+      "url": "https://metro.co.uk/2026/12/07/bizarre-story-giant-christmas-goat-burned-run-shot-29838081/",
+      "source": "Metro Weird News",
+      "country": "United Kingdom",
+      "source_type": "newspaper offbeat section",
+      "priority": "tabloid-offbeat",
+      "published": "2026-12-07T23:53:04+10:00",
+      "score": 25,
+      "why": "The headline is already trying not to laugh.",
+      "signals": [
+        "The headline is already trying not to laugh.",
+        "The scale is doing deadpan comedy.",
+        "Offbeat tabloid target: this source is built for odd headline wording."
+      ],
+      "image": "assets/data/headline-images/bizarre-story-of-giant-christmas-goat-which-has-been-bur-f321ed49de.svg"
+    },
+    {
       "id": "2-000-year-old-statue-of-mystery-woman-unearthed-in-impe-0823ab2ad5",
       "title": "2,000-year-old statue of mystery woman unearthed in impeccable condition",
       "url": "https://metro.co.uk/2026/12/02/2-000-year-old-statue-mystery-woman-unearthed-impeccable-condition-29831753/",
@@ -60,38 +95,21 @@
       "image": "assets/data/headline-images/2-000-year-old-statue-of-mystery-woman-unearthed-in-impe-0823ab2ad5.svg"
     },
     {
-      "id": "chocolate-fans-demand-celebrations-bring-back-missing-tr-a6b6827100",
-      "title": "Chocolate fans demand Celebrations bring back missing treat to tubs",
-      "url": "https://www.mirror.co.uk/lifestyle/chocolate-fans-demand-celebrations-bring-37817784",
+      "id": "shoppers-spot-rare-cadbury-chocolate-back-in-uk-supermar-5bbc6bfaa1",
+      "title": "Shoppers spot rare Cadbury chocolate back in UK supermarkets",
+      "url": "https://www.mirror.co.uk/lifestyle/shoppers-spot-rare-cadbury-chocolate-37951916",
       "source": "Mirror Weird News",
       "country": "United Kingdom",
       "source_type": "newspaper offbeat section",
       "priority": "tabloid-offbeat",
-      "published": "2026-12-03T17:48:29+10:00",
+      "published": "2026-12-07T21:34:35+10:00",
       "score": 19,
       "why": "A very ordinary object has wandered into serious news.",
       "signals": [
         "A very ordinary object has wandered into serious news.",
         "Offbeat tabloid target: this source is built for odd headline wording."
       ],
-      "image": "assets/data/headline-images/chocolate-fans-demand-celebrations-bring-back-missing-tr-a6b6827100.svg"
-    },
-    {
-      "id": "mystery-of-alexander-the-great-s-tomb-may-finally-be-sol-f8fc14508a",
-      "title": "Mystery of Alexander the Great’s tomb may finally be solved after major discovery",
-      "url": "https://metro.co.uk/2026/11/27/mystery-alexander-greats-tomb-may-finally-solved-major-discovery-29820850/",
-      "source": "Metro Weird News",
-      "country": "United Kingdom",
-      "source_type": "newspaper offbeat section",
-      "priority": "tabloid-offbeat",
-      "published": "2026-11-28T00:55:02+10:00",
-      "score": 19,
-      "why": "A mystery is doing a lot of work in a very small sentence.",
-      "signals": [
-        "A mystery is doing a lot of work in a very small sentence.",
-        "Offbeat tabloid target: this source is built for odd headline wording."
-      ],
-      "image": "assets/data/headline-images/mystery-of-alexander-the-great-s-tomb-may-finally-be-sol-f8fc14508a.svg"
+      "image": "assets/data/headline-images/shoppers-spot-rare-cadbury-chocolate-back-in-uk-supermar-5bbc6bfaa1.svg"
     },
     {
       "id": "britain-s-largest-amazon-depot-prepares-for-christmas-ch-61d90130ef",
@@ -145,6 +163,41 @@
       "image": "assets/data/headline-images/scientists-detect-dozens-of-mysterious-signals-in-search-f18ce8168b.svg"
     },
     {
+      "id": "shroud-of-turin-mystery-deepens-as-rediscovered-eyewitne-cfa4d04e8b",
+      "title": "Shroud of Turin mystery deepens as rediscovered eyewitness account strengthens case for Jesus' burial cloth",
+      "url": "https://www.dailymail.com/sciencetech/article-16351195/shroud-turin-jesus.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "source": "Daily Mail Science",
+      "country": "United Kingdom",
+      "source_type": "newspaper science / odd discoveries",
+      "priority": "tabloid",
+      "published": "2026-12-08T03:43:33+10:00",
+      "score": 14,
+      "why": "A mystery is doing a lot of work in a very small sentence.",
+      "signals": [
+        "A mystery is doing a lot of work in a very small sentence.",
+        "Tabloid target: ranked up when the wording already has a wobble."
+      ],
+      "image": "assets/data/headline-images/shroud-of-turin-mystery-deepens-as-rediscovered-eyewitne-cfa4d04e8b.svg"
+    },
+    {
+      "id": "mystery-of-3-600-year-old-skeleton-with-an-arrow-lodged--f2d16c51e3",
+      "title": "Mystery of 3,600-year-old skeleton with an ARROW lodged in its ribs: Archaeologists uncover remarkably rare Bronze Age burial",
+      "url": "https://www.dailymail.com/sciencetech/article-16351627/Mystery-skeleton-ARROW-lodged-ribs-Archaeologists.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "source": "Daily Mail Science",
+      "country": "United Kingdom",
+      "source_type": "newspaper science / odd discoveries",
+      "priority": "tabloid",
+      "published": "2026-12-08T02:14:55+10:00",
+      "score": 14,
+      "why": "A mystery is doing a lot of work in a very small sentence.",
+      "signals": [
+        "A mystery is doing a lot of work in a very small sentence.",
+        "The specific number gives the line a dry little thud.",
+        "Tabloid target: ranked up when the wording already has a wobble."
+      ],
+      "image": "assets/data/headline-images/mystery-of-3-600-year-old-skeleton-with-an-arrow-lodged--f2d16c51e3.svg"
+    },
+    {
       "id": "mystery-drones-return-to-terrorize-us-east-coast-as-flee-66cf2bd03a",
       "title": "Mystery drones return to terrorize US East Coast as fleets of glowing UFOs dominate the skies",
       "url": "https://www.dailymail.com/sciencetech/article-16345589/mysterious-drones-new-jersey-sightings.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
@@ -179,71 +232,85 @@
       "image": "assets/data/headline-images/forget-smaug-scientists-discover-a-real-life-dragon-dino-b1fa62b982.svg"
     },
     {
-      "id": "are-video-games-sexist-bizarre-study-finds-female-charac-b3b8b21161",
-      "title": "Are video games sexist? Bizarre study finds female characters with larger busts are less likely to carry weapons",
-      "url": "https://www.dailymail.com/sciencetech/article-16332869/video-games-sexist-Bizarre-study.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "source": "Daily Mail Science",
-      "country": "United Kingdom",
-      "source_type": "newspaper science / odd discoveries",
-      "priority": "tabloid",
-      "published": "2026-12-01T01:43:11+10:00",
-      "score": 14,
-      "why": "The headline is already trying not to laugh.",
-      "signals": [
-        "The headline is already trying not to laugh.",
-        "The question mark makes it feel like the host has paused for the room.",
-        "Tabloid target: ranked up when the wording already has a wobble."
-      ],
-      "image": "assets/data/headline-images/are-video-games-sexist-bizarre-study-finds-female-charac-b3b8b21161.svg"
-    },
-    {
-      "id": "travel-chaos-looms-as-fierce-winter-storms-threaten-five-9dde3b49c8",
-      "title": "Travel chaos looms as fierce winter storms threaten five US states with over two feet of snow",
-      "url": "https://www.dailymail.com/sciencetech/article-16340223/winter-storm-travel-chaos-colorado-arizona-nevada-oregon-idaho.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "source": "Daily Mail Science",
-      "country": "United Kingdom",
-      "source_type": "newspaper science / odd discoveries",
-      "priority": "tabloid",
-      "published": "2026-12-03T13:21:51+10:00",
-      "score": 13,
-      "why": "The word chaos gives it open-mic energy.",
-      "signals": [
-        "The word chaos gives it open-mic energy.",
-        "Tabloid target: ranked up when the wording already has a wobble."
-      ],
-      "image": "assets/data/headline-images/travel-chaos-looms-as-fierce-winter-storms-threaten-five-9dde3b49c8.svg"
-    },
-    {
-      "id": "christmas-flight-chaos-looms-as-qantaslink-pilots-threat-95ef0e0dae",
-      "title": "Christmas flight chaos looms as QantasLink pilots threaten strike action",
-      "url": "https://www.abc.net.au/news/2026-12-07/christmas-travel-disruption-looms-qantaslink-pilot-strike/107468886",
-      "source": "ABC News",
-      "country": "Australia",
-      "source_type": "public broadcaster / print-style newsroom",
-      "priority": "standard",
-      "published": "2026-12-07T11:49:50+10:00",
-      "score": 8,
-      "why": "The word chaos gives it open-mic energy.",
-      "signals": [
-        "The word chaos gives it open-mic energy."
-      ],
-      "image": "assets/data/headline-images/christmas-flight-chaos-looms-as-qantaslink-pilots-threat-95ef0e0dae.svg"
-    },
-    {
-      "id": "sydney-auction-clearance-rate-remains-at-six-year-low-be-190eef4f55",
-      "title": "Sydney auction clearance rate remains at six-year low before Reserve Bank meeting",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/07/sydney-auction-clearance-rate-remains-on-six-year-low-ahead-of-reserve-bank-meeting",
+      "id": "more-than-50-people-a-day-caught-ignoring-red-x-signs-on-d9cc4f370c",
+      "title": "More than 50 people a day caught ignoring red X signs on England’s smart motorways last year",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/08/people-caught-ignoring-red-x-signs-england-smart-motorways-fine-rac",
       "source": "The Guardian World",
       "country": "United Kingdom",
       "source_type": "newspaper",
       "priority": "standard",
-      "published": "2026-12-07T00:00:59+10:00",
+      "published": "2026-12-08T17:00:53+10:00",
+      "score": 9,
+      "why": "It has the shape of a tiny adventure reported with a straight face.",
+      "signals": [
+        "It has the shape of a tiny adventure reported with a straight face.",
+        "The specific number gives the line a dry little thud."
+      ],
+      "image": "assets/data/headline-images/more-than-50-people-a-day-caught-ignoring-red-x-signs-on-d9cc4f370c.svg"
+    },
+    {
+      "id": "mystery-pipe-leaves-authorities-scratching-their-heads-d9b5811ee8",
+      "title": "Mystery pipe leaves authorities scratching their heads",
+      "url": "https://www.rnz.co.nz/news/regions_taranaki/3076286/mystery-pipe-leaves-authorities-scratching-their-heads",
+      "source": "RNZ News",
+      "country": "New Zealand",
+      "source_type": "public broadcaster / print-style newsroom",
+      "priority": "standard",
+      "published": "2026-12-08T05:12:54+10:00",
+      "score": 9,
+      "why": "A mystery is doing a lot of work in a very small sentence.",
+      "signals": [
+        "A mystery is doing a lot of work in a very small sentence."
+      ],
+      "image": "assets/data/headline-images/mystery-pipe-leaves-authorities-scratching-their-heads-d9b5811ee8.svg"
+    },
+    {
+      "id": "man-s-body-recovered-after-search-for-missing-jetski-rid-3aaa2347e3",
+      "title": "Man's body recovered after search for missing jetski rider",
+      "url": "https://www.abc.net.au/news/2026-12-08/jetski-rider-body-found-after-lake-search/107475728",
+      "source": "ABC News",
+      "country": "Australia",
+      "source_type": "public broadcaster / print-style newsroom",
+      "priority": "standard",
+      "published": "2026-12-08T15:29:59+10:00",
+      "score": 8,
+      "why": "The second half quietly trips over the first half.",
+      "signals": [
+        "The second half quietly trips over the first half."
+      ],
+      "image": "assets/data/headline-images/man-s-body-recovered-after-search-for-missing-jetski-rid-3aaa2347e3.svg"
+    },
+    {
+      "id": "jobs-gone-permanently-as-us-lithium-giant-shutters-wa-re-1d1404f4df",
+      "title": "Jobs gone permanently as US lithium giant shutters WA refinery",
+      "url": "https://www.abc.net.au/news/2026-12-08/albemarle-to-shut-down-kemerton-lithium-refinery-permanently/107474170",
+      "source": "ABC News",
+      "country": "Australia",
+      "source_type": "public broadcaster / print-style newsroom",
+      "priority": "standard",
+      "published": "2026-12-08T13:50:16+10:00",
+      "score": 7,
+      "why": "The scale is doing deadpan comedy.",
+      "signals": [
+        "The scale is doing deadpan comedy."
+      ],
+      "image": "assets/data/headline-images/jobs-gone-permanently-as-us-lithium-giant-shutters-wa-re-1d1404f4df.svg"
+    },
+    {
+      "id": "slayyyter-worst-man-in-america-review-surprise-spin-off--e2250bc284",
+      "title": "Slayyyter: Worst Man in America review – Surprise spin-off album is big, brave and emotional",
+      "url": "https://www.irishtimes.com/culture/music/review/2026/12/08/slayyyter-worst-man-in-america-review-surprise-spin-off-album-is-big-brave-and-emotional/",
+      "source": "The Irish Times",
+      "country": "Ireland",
+      "source_type": "newspaper",
+      "priority": "standard",
+      "published": "2026-12-08T15:02:00+10:00",
       "score": 7,
       "why": "It has the shape of a tiny adventure reported with a straight face.",
       "signals": [
         "It has the shape of a tiny adventure reported with a straight face."
       ],
-      "image": "assets/data/headline-images/sydney-auction-clearance-rate-remains-at-six-year-low-be-190eef4f55.svg"
+      "image": "assets/data/headline-images/slayyyter-worst-man-in-america-review-surprise-spin-off--e2250bc284.svg"
     },
     {
       "id": "coles-and-woolworths-illegally-misled-customers-on-price-32aa287998",
