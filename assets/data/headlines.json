@@ -1,27 +1,45 @@
 {
   "site": "Straddie Headline Open Mic",
-  "date": "2026-12-08",
-  "generated_at": "2026-12-08T17:12:31.550928+10:00",
-  "generated_label": "08 Dec 2026, 05:12 PM AEST",
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T15:59:17.775840+10:00",
+  "generated_label": "09 Dec 2026, 03:59 PM AEST",
   "source_count": 14,
   "headline_count": 19,
   "headlines": [
     {
-      "id": "darwin-real-estate-the-latest-auction-and-sales-results--2f5a9838a6",
-      "title": "Darwin real estate: The latest auction and sales results for week ending December 6",
-      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNZEZ0UzctemVXUjZnTVN4bUZ5ZEFyeG50NUZCYl9YWXktMHNQM0RfT182RTJySzAxcFhhNDdibUtZOXcxSmtRVU1rRW0tWmY2emtzVEVxRVJuVW5CU01EWjIzT0R0bDUzaUwxRmpSaklrb3dpNGR6MDZrV0JBYWV1QXpkTWNETVpBY1VGV1h4ZEVVLVM5c1JwRzZBNkJRZk9aNHAxMERDUzdoQmo0a1Z4bDJJR2NHdl92RUtQQmdSUXV5VUV4TEJLTEFNa09QZWNZX0tCNUNqdGFNaXJqRWpkcHJRN0JkaVJiNy1Kc2RWbkE1amtudUwzakxjWXRCUWtaYzdTdk5TTVhyay1pWjlzdTczSHhGZw?oc=5",
+      "id": "callous-hit-run-driver-left-3-women-to-die-police-offer--40f19b8d1c",
+      "title": "Callous hit-run driver left 3 women to die, police offer $500k to solve mystery",
+      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPdlFfSEN1c2ptNFl0RmFmZkpsOXd3cS1sZWRhUzZfcDVmd1lHVTRqT1pqaURRSUxpYkUtdUhkLVFaSzVCcDBMQThIaXpRRzFyQTlmaF9MOGpZeVpLLVpRYzVIcmFRY1BkSkpDS2ZzWHJhWldOZmY3MFJjUWZydG1DTVRqSldEY2kyWWljRmY2dzhmeVVMcWtrTGptbWhSRVRrNTdmSHdHUjh1SHdQOGdrSl9wT2JLeDJ0SHMtcloxQ185dzR0WXQzcjVoRXVFSmRXel9DVGhYa3V5eUdPZTBZa3BiWVNMS1VFNGVGUnhtV2h1THdyR1JnZkx4QzhGRnpleE51WDhVVE93S2JrNWxfckxZUUNhRENFVXdma1VfcEJwaWk0ZmFsVVZBdzYwQ3c2YUtnUjhjWnJDMlNrc0ZySg?oc=5",
       "source": "NT News",
       "country": "Australia",
       "source_type": "Darwin newspaper / prime front-page target",
       "priority": "prime",
-      "published": "2026-12-08T04:30:00+10:00",
-      "score": 31,
-      "why": "It has the shape of a tiny adventure reported with a straight face.",
+      "published": "2026-12-09T00:30:00+10:00",
+      "score": 38,
+      "why": "A mystery is doing a lot of work in a very small sentence.",
       "signals": [
-        "It has the shape of a tiny adventure reported with a straight face.",
+        "A mystery is doing a lot of work in a very small sentence.",
+        "A serious-news word is sharing a sentence with something very ordinary.",
         "Prime NT News target: Darwin front-page energy gets first look."
       ],
-      "image": "assets/data/headline-images/darwin-real-estate-the-latest-auction-and-sales-results--2f5a9838a6.svg"
+      "image": "assets/data/headline-images/callous-hit-run-driver-left-3-women-to-die-police-offer--40f19b8d1c.svg"
+    },
+    {
+      "id": "online-chaos-as-gather-round-ticketing-system-freezes-6efad248cd",
+      "title": "Online chaos as Gather Round ticketing system freezes",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdllUaWlmVzNBd0RwRnV2eS16NjFyMlRtaXI3Y0J1UUZBaHJqQ0NYV3dwdVhmaW14enZsR1ltNnVvalZJX0F5ckdWd1lUNGNVRDZNVGtzT0g3QWJKc2E3dnRhVVRWS3R3YWpBcXpPMXJ4RGhvQnU0SWlWOTJyaS1zdnRrQnh6U0pXTGFIdG9mY3V6V1hqYV96a3Bhbmx0cDA4TjF1OEJ6Z0NGTlN4VF9CMGJxcUdwTldDQ0Zvb29DaDRLNFhIanhnX04zbnI?oc=5",
+      "source": "NT News",
+      "country": "Australia",
+      "source_type": "Darwin newspaper / prime front-page target",
+      "priority": "prime",
+      "published": "2026-12-09T11:36:31+10:00",
+      "score": 32,
+      "why": "The word chaos gives it open-mic energy.",
+      "signals": [
+        "The word chaos gives it open-mic energy.",
+        "Prime NT News target: Darwin front-page energy gets first look."
+      ],
+      "image": "assets/data/headline-images/online-chaos-as-gather-round-ticketing-system-freezes-6efad248cd.svg"
     },
     {
       "id": "car-giant-hit-hard-by-new-aus-privacy-laws-01fbb25615",
@@ -112,21 +130,21 @@
       "image": "assets/data/headline-images/shoppers-spot-rare-cadbury-chocolate-back-in-uk-supermar-5bbc6bfaa1.svg"
     },
     {
-      "id": "britain-s-largest-amazon-depot-prepares-for-christmas-ch-61d90130ef",
-      "title": "Britain's largest Amazon depot prepares for Christmas chaos in dramatic images",
-      "url": "https://www.mirror.co.uk/news/uk-news/amazon-depot-dunfermline-christmas-shopping-37944260",
+      "id": "man-eating-tiger-on-the-loose-after-escaping-india-zoo-j-b6026ab57c",
+      "title": "Man-eating tiger on the loose after escaping India zoo just months after 'killing two people'",
+      "url": "https://www.mirror.co.uk/news/world-news/man-eating-tiger-loose-after-37957136",
       "source": "Mirror Weird News",
       "country": "United Kingdom",
       "source_type": "newspaper offbeat section",
       "priority": "tabloid-offbeat",
-      "published": "2026-12-04T20:19:18+10:00",
-      "score": 18,
-      "why": "The word chaos gives it open-mic energy.",
+      "published": "2026-12-09T03:43:10+10:00",
+      "score": 17,
+      "why": "It has the shape of a tiny adventure reported with a straight face.",
       "signals": [
-        "The word chaos gives it open-mic energy.",
+        "It has the shape of a tiny adventure reported with a straight face.",
         "Offbeat tabloid target: this source is built for odd headline wording."
       ],
-      "image": "assets/data/headline-images/britain-s-largest-amazon-depot-prepares-for-christmas-ch-61d90130ef.svg"
+      "image": "assets/data/headline-images/man-eating-tiger-on-the-loose-after-escaping-india-zoo-j-b6026ab57c.svg"
     },
     {
       "id": "nasa-contractor-admits-trying-to-flog-stolen-30k-lunar-r-825e2984ff",
@@ -144,23 +162,6 @@
         "Offbeat tabloid target: this source is built for odd headline wording."
       ],
       "image": "assets/data/headline-images/nasa-contractor-admits-trying-to-flog-stolen-30k-lunar-r-825e2984ff.svg"
-    },
-    {
-      "id": "scientists-detect-dozens-of-mysterious-signals-in-search-f18ce8168b",
-      "title": "Scientists detect dozens of mysterious signals in search of aliens that could already be watching Earth",
-      "url": "https://www.dailymail.com/sciencetech/article-16318031/scientists-detect-radio-signals-seti-california.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "source": "Daily Mail Science",
-      "country": "United Kingdom",
-      "source_type": "newspaper science / odd discoveries",
-      "priority": "tabloid",
-      "published": "2026-11-29T12:54:14+10:00",
-      "score": 15,
-      "why": "A wonderfully specific detail has taken centre stage.",
-      "signals": [
-        "A wonderfully specific detail has taken centre stage.",
-        "Tabloid target: ranked up when the wording already has a wobble."
-      ],
-      "image": "assets/data/headline-images/scientists-detect-dozens-of-mysterious-signals-in-search-f18ce8168b.svg"
     },
     {
       "id": "shroud-of-turin-mystery-deepens-as-rediscovered-eyewitne-cfa4d04e8b",
@@ -232,101 +233,103 @@
       "image": "assets/data/headline-images/forget-smaug-scientists-discover-a-real-life-dragon-dino-b1fa62b982.svg"
     },
     {
-      "id": "more-than-50-people-a-day-caught-ignoring-red-x-signs-on-d9cc4f370c",
-      "title": "More than 50 people a day caught ignoring red X signs on England’s smart motorways last year",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/08/people-caught-ignoring-red-x-signs-england-smart-motorways-fine-rac",
-      "source": "The Guardian World",
+      "id": "are-video-games-sexist-bizarre-study-finds-female-charac-b3b8b21161",
+      "title": "Are video games sexist? Bizarre study finds female characters with larger busts are less likely to carry weapons",
+      "url": "https://www.dailymail.com/sciencetech/article-16332869/video-games-sexist-Bizarre-study.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "source": "Daily Mail Science",
       "country": "United Kingdom",
-      "source_type": "newspaper",
-      "priority": "standard",
-      "published": "2026-12-08T17:00:53+10:00",
-      "score": 9,
-      "why": "It has the shape of a tiny adventure reported with a straight face.",
+      "source_type": "newspaper science / odd discoveries",
+      "priority": "tabloid",
+      "published": "2026-12-01T01:43:11+10:00",
+      "score": 14,
+      "why": "The headline is already trying not to laugh.",
       "signals": [
-        "It has the shape of a tiny adventure reported with a straight face.",
-        "The specific number gives the line a dry little thud."
+        "The headline is already trying not to laugh.",
+        "The question mark makes it feel like the host has paused for the room.",
+        "Tabloid target: ranked up when the wording already has a wobble."
       ],
-      "image": "assets/data/headline-images/more-than-50-people-a-day-caught-ignoring-red-x-signs-on-d9cc4f370c.svg"
+      "image": "assets/data/headline-images/are-video-games-sexist-bizarre-study-finds-female-charac-b3b8b21161.svg"
     },
     {
-      "id": "mystery-pipe-leaves-authorities-scratching-their-heads-d9b5811ee8",
-      "title": "Mystery pipe leaves authorities scratching their heads",
-      "url": "https://www.rnz.co.nz/news/regions_taranaki/3076286/mystery-pipe-leaves-authorities-scratching-their-heads",
-      "source": "RNZ News",
-      "country": "New Zealand",
-      "source_type": "public broadcaster / print-style newsroom",
-      "priority": "standard",
-      "published": "2026-12-08T05:12:54+10:00",
-      "score": 9,
-      "why": "A mystery is doing a lot of work in a very small sentence.",
-      "signals": [
-        "A mystery is doing a lot of work in a very small sentence."
-      ],
-      "image": "assets/data/headline-images/mystery-pipe-leaves-authorities-scratching-their-heads-d9b5811ee8.svg"
-    },
-    {
-      "id": "man-s-body-recovered-after-search-for-missing-jetski-rid-3aaa2347e3",
-      "title": "Man's body recovered after search for missing jetski rider",
-      "url": "https://www.abc.net.au/news/2026-12-08/jetski-rider-body-found-after-lake-search/107475728",
-      "source": "ABC News",
-      "country": "Australia",
-      "source_type": "public broadcaster / print-style newsroom",
-      "priority": "standard",
-      "published": "2026-12-08T15:29:59+10:00",
-      "score": 8,
-      "why": "The second half quietly trips over the first half.",
-      "signals": [
-        "The second half quietly trips over the first half."
-      ],
-      "image": "assets/data/headline-images/man-s-body-recovered-after-search-for-missing-jetski-rid-3aaa2347e3.svg"
-    },
-    {
-      "id": "jobs-gone-permanently-as-us-lithium-giant-shutters-wa-re-1d1404f4df",
-      "title": "Jobs gone permanently as US lithium giant shutters WA refinery",
-      "url": "https://www.abc.net.au/news/2026-12-08/albemarle-to-shut-down-kemerton-lithium-refinery-permanently/107474170",
-      "source": "ABC News",
-      "country": "Australia",
-      "source_type": "public broadcaster / print-style newsroom",
-      "priority": "standard",
-      "published": "2026-12-08T13:50:16+10:00",
-      "score": 7,
-      "why": "The scale is doing deadpan comedy.",
-      "signals": [
-        "The scale is doing deadpan comedy."
-      ],
-      "image": "assets/data/headline-images/jobs-gone-permanently-as-us-lithium-giant-shutters-wa-re-1d1404f4df.svg"
-    },
-    {
-      "id": "slayyyter-worst-man-in-america-review-surprise-spin-off--e2250bc284",
-      "title": "Slayyyter: Worst Man in America review – Surprise spin-off album is big, brave and emotional",
-      "url": "https://www.irishtimes.com/culture/music/review/2026/12/08/slayyyter-worst-man-in-america-review-surprise-spin-off-album-is-big-brave-and-emotional/",
+      "id": "noel-mcgrath-was-stillness-and-everlasting-style-with-an-c2fcf7bf30",
+      "title": "Noel McGrath was stillness and everlasting style with an ability to play outside the chaos",
+      "url": "https://www.irishtimes.com/sport/gaelic-games/2026/12/08/noel-mcgrath-the-genius-tipperary-playmaker-who-turned-every-pitch-into-a-playground/",
       "source": "The Irish Times",
       "country": "Ireland",
       "source_type": "newspaper",
       "priority": "standard",
-      "published": "2026-12-08T15:02:00+10:00",
+      "published": "2026-12-08T22:27:09+10:00",
+      "score": 8,
+      "why": "The word chaos gives it open-mic energy.",
+      "signals": [
+        "The word chaos gives it open-mic energy."
+      ],
+      "image": "assets/data/headline-images/noel-mcgrath-was-stillness-and-everlasting-style-with-an-c2fcf7bf30.svg"
+    },
+    {
+      "id": "door-stolen-from-kawakawa-s-famous-hundertwasser-toilets-d70270dec7",
+      "title": "Door stolen from Kawakawa's famous Hundertwasser toilets returned",
+      "url": "https://www.rnz.co.nz/news/crime-and-justice/3120536/door-stolen-from-kawakawa-s-famous-hundertwasser-toilets-returned",
+      "source": "RNZ News",
+      "country": "New Zealand",
+      "source_type": "public broadcaster / print-style newsroom",
+      "priority": "standard",
+      "published": "2026-12-09T13:09:22+10:00",
       "score": 7,
       "why": "It has the shape of a tiny adventure reported with a straight face.",
       "signals": [
         "It has the shape of a tiny adventure reported with a straight face."
       ],
-      "image": "assets/data/headline-images/slayyyter-worst-man-in-america-review-surprise-spin-off--e2250bc284.svg"
+      "image": "assets/data/headline-images/door-stolen-from-kawakawa-s-famous-hundertwasser-toilets-d70270dec7.svg"
     },
     {
-      "id": "coles-and-woolworths-illegally-misled-customers-on-price-32aa287998",
-      "title": "Coles and Woolworths illegally misled customers on prices. You can bet your Tiny Teddy they’re still playing tricks",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/04/coles-and-woolworths-illegally-misled-customers-on-prices-you-can-bet-your-tiny-teddy-theyre-still-playing-tricks",
-      "source": "The Guardian Australia",
-      "country": "Australia",
+      "id": "rbnz-rate-rise-looms-despite-october-surprise-aea15ae645",
+      "title": "RBNZ rate rise looms despite October surprise",
+      "url": "https://www.rnz.co.nz/news/business/3103611/rbnz-rate-rise-looms-despite-october-surprise",
+      "source": "RNZ News",
+      "country": "New Zealand",
+      "source_type": "public broadcaster / print-style newsroom",
+      "priority": "standard",
+      "published": "2026-12-09T05:07:41+10:00",
+      "score": 7,
+      "why": "It has the shape of a tiny adventure reported with a straight face.",
+      "signals": [
+        "It has the shape of a tiny adventure reported with a straight face."
+      ],
+      "image": "assets/data/headline-images/rbnz-rate-rise-looms-despite-october-surprise-aea15ae645.svg"
+    },
+    {
+      "id": "billy-loughnane-makes-record-breaking-win-at-southwell-1714b421b7",
+      "title": "Billy Loughnane makes record-breaking win at Southwell",
+      "url": "https://www.irishtimes.com/sport/racing/2026/12/08/billy-loughnane-makes-record-breaking-win-at-southwell/",
+      "source": "The Irish Times",
+      "country": "Ireland",
       "source_type": "newspaper",
       "priority": "standard",
-      "published": "2026-12-04T15:42:14+10:00",
-      "score": 5,
-      "why": "The scale is doing deadpan comedy.",
+      "published": "2026-12-09T03:27:37+10:00",
+      "score": 7,
+      "why": "It has the shape of a tiny adventure reported with a straight face.",
       "signals": [
-        "The scale is doing deadpan comedy."
+        "It has the shape of a tiny adventure reported with a straight face."
       ],
-      "image": "assets/data/headline-images/coles-and-woolworths-illegally-misled-customers-on-price-32aa287998.svg"
+      "image": "assets/data/headline-images/billy-loughnane-makes-record-breaking-win-at-southwell-1714b421b7.svg"
+    },
+    {
+      "id": "millions-of-people-will-get-a-10-christmas-bonus-who-get-d0639771d7",
+      "title": "Millions of people will get a £10 Christmas bonus - who gets it and when?",
+      "url": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "country": "United Kingdom",
+      "source_type": "public broadcaster / print-style newsroom",
+      "priority": "standard",
+      "published": "2026-12-09T10:00:11+10:00",
+      "score": 5,
+      "why": "The question mark makes it feel like the host has paused for the room.",
+      "signals": [
+        "The question mark makes it feel like the host has paused for the room.",
+        "The specific number gives the line a dry little thud."
+      ],
+      "image": "assets/data/headline-images/millions-of-people-will-get-a-10-christmas-bonus-who-get-d0639771d7.svg"
     }
   ],
   "feed_errors": [
