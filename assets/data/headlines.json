@@ -1,10 +1,10 @@
 {
   "site": "Straddie Headline Open Mic",
-  "date": "2026-12-09",
-  "generated_at": "2026-12-09T15:59:17.775840+10:00",
-  "generated_label": "09 Dec 2026, 03:59 PM AEST",
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T19:52:18.224322+10:00",
+  "generated_label": "10 Dec 2026, 07:52 PM AEST",
   "source_count": 14,
-  "headline_count": 19,
+  "headline_count": 21,
   "headlines": [
     {
       "id": "callous-hit-run-driver-left-3-women-to-die-police-offer--40f19b8d1c",
@@ -25,23 +25,6 @@
       "image": "assets/data/headline-images/callous-hit-run-driver-left-3-women-to-die-police-offer--40f19b8d1c.svg"
     },
     {
-      "id": "online-chaos-as-gather-round-ticketing-system-freezes-6efad248cd",
-      "title": "Online chaos as Gather Round ticketing system freezes",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdllUaWlmVzNBd0RwRnV2eS16NjFyMlRtaXI3Y0J1UUZBaHJqQ0NYV3dwdVhmaW14enZsR1ltNnVvalZJX0F5ckdWd1lUNGNVRDZNVGtzT0g3QWJKc2E3dnRhVVRWS3R3YWpBcXpPMXJ4RGhvQnU0SWlWOTJyaS1zdnRrQnh6U0pXTGFIdG9mY3V6V1hqYV96a3Bhbmx0cDA4TjF1OEJ6Z0NGTlN4VF9CMGJxcUdwTldDQ0Zvb29DaDRLNFhIanhnX04zbnI?oc=5",
-      "source": "NT News",
-      "country": "Australia",
-      "source_type": "Darwin newspaper / prime front-page target",
-      "priority": "prime",
-      "published": "2026-12-09T11:36:31+10:00",
-      "score": 32,
-      "why": "The word chaos gives it open-mic energy.",
-      "signals": [
-        "The word chaos gives it open-mic energy.",
-        "Prime NT News target: Darwin front-page energy gets first look."
-      ],
-      "image": "assets/data/headline-images/online-chaos-as-gather-round-ticketing-system-freezes-6efad248cd.svg"
-    },
-    {
       "id": "car-giant-hit-hard-by-new-aus-privacy-laws-01fbb25615",
       "title": "Car giant hit hard by new Aus privacy laws",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPR18zNVFwN1d6d1BLSjBIM3hkdlRSVHA1aElrZzlZLUIxb1licFRaNldjWGM1S3VfNGt6czJ0c0w4d05SUWRsakJHODJqQmNETC1XeGc4VkdlTzJfOWp5Sk9wQW5JSkRaYTlFQnJHcDhwTldCT0I1R2lHaXlwVElTRHI1dFljb3gyRGl3cDVPb1MwdmdSYXhuVTFsaEJNZGNrLXNLUTF1Qm82UnY5Mzdob0hZNUJDdFhNVnhBTVJtRVljN01Zd1dYc2x1V0ZIdDNr?oc=5",
@@ -49,7 +32,7 @@
       "country": "Australia",
       "source_type": "Darwin newspaper / prime front-page target",
       "priority": "prime",
-      "published": "2026-12-08T13:02:40+10:00",
+      "published": "2026-12-09T07:43:00+10:00",
       "score": 31,
       "why": "The scale is doing deadpan comedy.",
       "signals": [
@@ -113,21 +96,21 @@
       "image": "assets/data/headline-images/2-000-year-old-statue-of-mystery-woman-unearthed-in-impe-0823ab2ad5.svg"
     },
     {
-      "id": "shoppers-spot-rare-cadbury-chocolate-back-in-uk-supermar-5bbc6bfaa1",
-      "title": "Shoppers spot rare Cadbury chocolate back in UK supermarkets",
-      "url": "https://www.mirror.co.uk/lifestyle/shoppers-spot-rare-cadbury-chocolate-37951916",
+      "id": "christmas-chocolate-feels-like-the-80s-spotted-at-m-s-as-2533c0885c",
+      "title": "Christmas chocolate feels 'like the 80s' spotted at M&S as fans rush to buy them",
+      "url": "https://www.mirror.co.uk/lifestyle/christmas-chocolate-feels-like-80s-37959718",
       "source": "Mirror Weird News",
       "country": "United Kingdom",
       "source_type": "newspaper offbeat section",
       "priority": "tabloid-offbeat",
-      "published": "2026-12-07T21:34:35+10:00",
+      "published": "2026-12-10T01:56:41+10:00",
       "score": 19,
       "why": "A very ordinary object has wandered into serious news.",
       "signals": [
         "A very ordinary object has wandered into serious news.",
         "Offbeat tabloid target: this source is built for odd headline wording."
       ],
-      "image": "assets/data/headline-images/shoppers-spot-rare-cadbury-chocolate-back-in-uk-supermar-5bbc6bfaa1.svg"
+      "image": "assets/data/headline-images/christmas-chocolate-feels-like-the-80s-spotted-at-m-s-as-2533c0885c.svg"
     },
     {
       "id": "man-eating-tiger-on-the-loose-after-escaping-india-zoo-j-b6026ab57c",
@@ -251,85 +234,132 @@
       "image": "assets/data/headline-images/are-video-games-sexist-bizarre-study-finds-female-charac-b3b8b21161.svg"
     },
     {
-      "id": "noel-mcgrath-was-stillness-and-everlasting-style-with-an-c2fcf7bf30",
-      "title": "Noel McGrath was stillness and everlasting style with an ability to play outside the chaos",
-      "url": "https://www.irishtimes.com/sport/gaelic-games/2026/12/08/noel-mcgrath-the-genius-tipperary-playmaker-who-turned-every-pitch-into-a-playground/",
-      "source": "The Irish Times",
-      "country": "Ireland",
+      "id": "late-night-takes-interest-in-trump-s-unusual-appeal-to-t-e0b8c233bc",
+      "title": "Late Night Takes Interest in Trump’s Unusual Appeal to the Fed",
+      "url": "https://www.nytimes.com/2026/12/10/arts/television/late-night-trump-fed-interest-rates.html",
+      "source": "The New York Times",
+      "country": "United States",
       "source_type": "newspaper",
       "priority": "standard",
-      "published": "2026-12-08T22:27:09+10:00",
+      "published": "2026-12-10T17:00:38+10:00",
+      "score": 10,
+      "why": "The headline is already trying not to laugh.",
+      "signals": [
+        "The headline is already trying not to laugh."
+      ],
+      "image": "assets/data/headline-images/late-night-takes-interest-in-trump-s-unusual-appeal-to-t-e0b8c233bc.svg"
+    },
+    {
+      "id": "i-thought-i-was-going-to-drown-factory-worker-s-ordeal-i-4483928e0f",
+      "title": "'I thought I was going to drown': Factory worker's ordeal in pit of cheese waste",
+      "url": "https://www.bbc.co.uk/news/articles/cm20qkgk41k3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "country": "United Kingdom",
+      "source_type": "public broadcaster / print-style newsroom",
+      "priority": "standard",
+      "published": "2026-12-10T16:13:37+10:00",
+      "score": 9,
+      "why": "A very ordinary object has wandered into serious news.",
+      "signals": [
+        "A very ordinary object has wandered into serious news."
+      ],
+      "image": "assets/data/headline-images/i-thought-i-was-going-to-drown-factory-worker-s-ordeal-i-4483928e0f.svg"
+    },
+    {
+      "id": "fbi-director-kash-patel-stops-in-russia-for-a-mystery-vi-16f7c3e2f1",
+      "title": "FBI Director Kash Patel Stops in Russia for a Mystery Visit",
+      "url": "https://www.nytimes.com/2026/12/09/us/politics/kash-patel-fbi-russia-visit.html",
+      "source": "The New York Times",
+      "country": "United States",
+      "source_type": "newspaper",
+      "priority": "standard",
+      "published": "2026-12-10T09:21:40+10:00",
+      "score": 9,
+      "why": "A mystery is doing a lot of work in a very small sentence.",
+      "signals": [
+        "A mystery is doing a lot of work in a very small sentence."
+      ],
+      "image": "assets/data/headline-images/fbi-director-kash-patel-stops-in-russia-for-a-mystery-vi-16f7c3e2f1.svg"
+    },
+    {
+      "id": "comedy-road-trip-chaos-brings-together-an-unlikely-duo-1b96247a5c",
+      "title": "Comedy road trip chaos brings together an unlikely duo",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m002mqz1/planes-trains-and-automobiles?at_mid=Y5VovQFaZh&at_campaign=Planes_Trains_and_Automobiles&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m002mqz1&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Planes_Trains_and_Automobiles&at_bbc_team=BBC",
+      "source": "BBC News",
+      "country": "United Kingdom",
+      "source_type": "public broadcaster / print-style newsroom",
+      "priority": "standard",
+      "published": "2026-12-05T11:00:11+10:00",
       "score": 8,
       "why": "The word chaos gives it open-mic energy.",
       "signals": [
         "The word chaos gives it open-mic energy."
       ],
-      "image": "assets/data/headline-images/noel-mcgrath-was-stillness-and-everlasting-style-with-an-c2fcf7bf30.svg"
+      "image": "assets/data/headline-images/comedy-road-trip-chaos-brings-together-an-unlikely-duo-1b96247a5c.svg"
     },
     {
-      "id": "door-stolen-from-kawakawa-s-famous-hundertwasser-toilets-d70270dec7",
-      "title": "Door stolen from Kawakawa's famous Hundertwasser toilets returned",
-      "url": "https://www.rnz.co.nz/news/crime-and-justice/3120536/door-stolen-from-kawakawa-s-famous-hundertwasser-toilets-returned",
-      "source": "RNZ News",
-      "country": "New Zealand",
-      "source_type": "public broadcaster / print-style newsroom",
-      "priority": "standard",
-      "published": "2026-12-09T13:09:22+10:00",
-      "score": 7,
-      "why": "It has the shape of a tiny adventure reported with a straight face.",
-      "signals": [
-        "It has the shape of a tiny adventure reported with a straight face."
-      ],
-      "image": "assets/data/headline-images/door-stolen-from-kawakawa-s-famous-hundertwasser-toilets-d70270dec7.svg"
-    },
-    {
-      "id": "rbnz-rate-rise-looms-despite-october-surprise-aea15ae645",
-      "title": "RBNZ rate rise looms despite October surprise",
-      "url": "https://www.rnz.co.nz/news/business/3103611/rbnz-rate-rise-looms-despite-october-surprise",
-      "source": "RNZ News",
-      "country": "New Zealand",
-      "source_type": "public broadcaster / print-style newsroom",
-      "priority": "standard",
-      "published": "2026-12-09T05:07:41+10:00",
-      "score": 7,
-      "why": "It has the shape of a tiny adventure reported with a straight face.",
-      "signals": [
-        "It has the shape of a tiny adventure reported with a straight face."
-      ],
-      "image": "assets/data/headline-images/rbnz-rate-rise-looms-despite-october-surprise-aea15ae645.svg"
-    },
-    {
-      "id": "billy-loughnane-makes-record-breaking-win-at-southwell-1714b421b7",
-      "title": "Billy Loughnane makes record-breaking win at Southwell",
-      "url": "https://www.irishtimes.com/sport/racing/2026/12/08/billy-loughnane-makes-record-breaking-win-at-southwell/",
+      "id": "aer-lingus-vote-on-industrial-action-threatens-christmas-e99439c055",
+      "title": "Aer Lingus vote on industrial action threatens Christmas travel chaos",
+      "url": "https://www.irishtimes.com/business/2026/12/09/aer-lingus-cabin-crew-and-office-workers-vote-on-industrial-action/",
       "source": "The Irish Times",
       "country": "Ireland",
       "source_type": "newspaper",
       "priority": "standard",
-      "published": "2026-12-09T03:27:37+10:00",
+      "published": "2026-12-10T05:04:37+10:00",
+      "score": 8,
+      "why": "The word chaos gives it open-mic energy.",
+      "signals": [
+        "The word chaos gives it open-mic energy."
+      ],
+      "image": "assets/data/headline-images/aer-lingus-vote-on-industrial-action-threatens-christmas-e99439c055.svg"
+    },
+    {
+      "id": "row-over-biden-s-presidential-library-plans-escalate-aft-fce8a4531c",
+      "title": "Row over Biden’s presidential library plans escalate after new pushback",
+      "url": "https://www.theguardian.com/us-news/2026/dec/09/delaware-joe-biden-presidential-library",
+      "source": "The Guardian World",
+      "country": "United Kingdom",
+      "source_type": "newspaper",
+      "priority": "standard",
+      "published": "2026-12-10T10:49:27+10:00",
+      "score": 7,
+      "why": "It turns a small thing into a public argument.",
+      "signals": [
+        "It turns a small thing into a public argument."
+      ],
+      "image": "assets/data/headline-images/row-over-biden-s-presidential-library-plans-escalate-aft-fce8a4531c.svg"
+    },
+    {
+      "id": "fake-refugee-claims-alleged-kidnap-plot-and-stolen-benef-ae69b166c1",
+      "title": "Fake refugee claims, alleged kidnap plot and stolen benefits court documents show",
+      "url": "https://www.rnz.co.nz/news/crime-and-justice/3148379/fake-refugee-claims-alleged-kidnap-plot-and-stolen-benefits-court-documents-show",
+      "source": "RNZ News",
+      "country": "New Zealand",
+      "source_type": "public broadcaster / print-style newsroom",
+      "priority": "standard",
+      "published": "2026-12-10T16:23:50+10:00",
       "score": 7,
       "why": "It has the shape of a tiny adventure reported with a straight face.",
       "signals": [
         "It has the shape of a tiny adventure reported with a straight face."
       ],
-      "image": "assets/data/headline-images/billy-loughnane-makes-record-breaking-win-at-southwell-1714b421b7.svg"
+      "image": "assets/data/headline-images/fake-refugee-claims-alleged-kidnap-plot-and-stolen-benef-ae69b166c1.svg"
     },
     {
-      "id": "millions-of-people-will-get-a-10-christmas-bonus-who-get-d0639771d7",
-      "title": "Millions of people will get a £10 Christmas bonus - who gets it and when?",
-      "url": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "country": "United Kingdom",
+      "id": "rare-mounted-huia-up-for-auction-my-jaw-dropped-85a28acbb4",
+      "title": "Rare mounted huia up for auction: 'My jaw dropped'",
+      "url": "https://www.rnz.co.nz/life/culture/rare-mounted-huia-up-for-auction-my-jaw-dropped",
+      "source": "RNZ News",
+      "country": "New Zealand",
       "source_type": "public broadcaster / print-style newsroom",
       "priority": "standard",
-      "published": "2026-12-09T10:00:11+10:00",
-      "score": 5,
-      "why": "The question mark makes it feel like the host has paused for the room.",
+      "published": "2026-12-10T10:03:35+10:00",
+      "score": 7,
+      "why": "It has the shape of a tiny adventure reported with a straight face.",
       "signals": [
-        "The question mark makes it feel like the host has paused for the room.",
-        "The specific number gives the line a dry little thud."
+        "It has the shape of a tiny adventure reported with a straight face."
       ],
-      "image": "assets/data/headline-images/millions-of-people-will-get-a-10-christmas-bonus-who-get-d0639771d7.svg"
+      "image": "assets/data/headline-images/rare-mounted-huia-up-for-auction-my-jaw-dropped-85a28acbb4.svg"
     }
   ],
   "feed_errors": [
