@@ -1,41 +1,38 @@
-name: Daily headline refresh
-
+name: Check the reviewed headline site
 on:
-  schedule:
-    # 7:35am Brisbane / AEST. Brisbane does not use daylight saving time.
-    - cron: "35 21 * * *"
+  push:
+  pull_request:
   workflow_dispatch:
-
 permissions:
-  contents: write
-
-concurrency:
-  group: daily-headline-refresh
-  cancel-in-progress: false
-
+  contents: read
 jobs:
-  refresh:
-    runs-on: ubuntu-latest
+  check:
+    runs-on: ubuntu-24.04
     steps:
-      - name: Check out site
-        uses: actions/checkout@v4
-
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
         with:
-          python-version: "3.x"
-
-      - name: Refresh headline board
-        run: python tools/refresh_site.py
-
-      - name: Commit refreshed site
+          python-version: "3.12"
+      - run: python -m unittest discover -s tests -v
+      - run: python tools/refresh_site.py --check
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Check desktop and phone interactions
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/data/headlines.json assets/data/headline-images data/archive docs/site-map.md *.html
-          if git diff --cached --quiet; then
-            echo "No headline changes to commit."
-          else
-            git commit -m "Refresh daily headline board"
-            git push
-          fi
+          npm install --no-save --package-lock=false playwright@1.56.1
+          npx playwright install --with-deps chromium
+          mkdir -p browser-checks
+          python -m http.server 4173 --bind 127.0.0.1 >/tmp/straddie-server.log 2>&1 &
+          trap 'kill $! 2>/dev/null || true' EXIT
+          for attempt in {1..25}; do
+            if curl -fsS http://127.0.0.1:4173/ > /dev/null; then break; fi
+            sleep 1
+          done
+          SCREENSHOTS=browser-checks node tests/browser.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: straddie-browser-checks
+          path: browser-checks/*.png
+          if-no-files-found: ignore
